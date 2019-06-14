@@ -1,0 +1,137 @@
+# Repository description
+
+```zsh
+% tree  -L 1
+.
+├── add_preamble_license.sh
+├── common
+├── device
+├── doc
+├── examples
+├── host
+├── input
+├── LICENSE
+├── logo.png
+├── Makefile
+├── preamble_license
+├── prebuilt
+├── README.md
+├── remove_preamble_license.sh
+├── stringify_ocl_krnls.sh
+├── win
+└── wrapcl
+
+9 directories, 8 files
+```
+
+**[bin](bin)**: Linux binary files are placed here once compiled.
+
+| File                     | Description                                                                             |
+|--------------------------|-----------------------------------------------------------------------------------------|
+| `ocladock_<type>_<N>wi`  | Binary file for `<type>` (cpu, gpu) device with `<N>` (16, 32, 64, 128, 256) work items |
+
+**[common](common)**: common header files for host and device.
+
+| File                | Description                                                                       |
+|---------------------|-----------------------------------------------------------------------------------|
+| [calcenergy_basic.h](common/calcenergy_basic.h)  | Basic defines and macros for energy calculation      |
+| [defines.h](common/defines.h)           | Basic defines for energy calculation and kernels optimization |
+
+**[device](device)**: source files containing kernels.
+
+| File                 | Description                                                                   |
+|----------------------|-------------------------------------------------------------------------------|
+| [auxiliary_genetic.cl](device/auxiliary_genetic.cl) | Auxiliary functions for energy calculation     |
+| [calcenergy.cl](device/calcenergy.cl)   | Main function for energy calculation                       |
+| [kernel1.cl](device/kernel1.cl) | `gpu_calc_initpop`: calculates the energy of initial population    |
+| [kernel2.cl](device/kernel2.cl) | `gpu_sum_evals`: sums the evaluation counter states                |
+| [kernel3.cl](device/kernel3.cl) | `perform_LS`: performs the local search                            |
+| [kernel4.cl](device/kernel4.cl) | `gpu_gen_and_eval_newpops`: performs the genetic generation        |
+| [calcgradient.cl](device/calcgradient.cl)                                |                                                                    | [kernel_sd.cl FIXME](device/)   |                                                                    |
+| [kernel_fire.cl FIXME](device/) |                                                                    |         | [kernel_ad.cl FIXME](device/)   |                                                                    |
+
+~~**[doc](doc)**: documentation files.~~ -> `FIXME-> WITH WIKI THESE MIGHT NOT BE NEEDED ANYMORE`
+
+~~**[examples/output](examples/output)**: examples of docking log files.~~
+
+**[host](host)**: host source files.
+
+| File                 | Description                                                                   |
+|----------------------|-------------------------------------------------------------------------------|
+| calcenergy{[.h](host/inc/calcenergy.h)}{[.cpp](host/src/calcenergy.cpp)} | Auxiliary functions for parallel energy-calculation     |
+| getparameters{[.h](host/inc/getparameters.h)}{[.cpp](host/src/getparameters.cpp)}| Functions for processing program input arguments   |
+| miscellaneous{[.h](host/inc/miscellaneous.h)}{[.cpp](host/src/miscellaneous.cpp)} | General-purpose functions    |
+| [main.cpp](host/src/main.cpp) | Main source file     |
+| performdocking{[.h](host/inc/performdocking.h)}{[.cpp](host/src/performdocking.cpp)} | Entry point for OpenCL-platform setup and kernels execution    |
+| processgrid{[.h](host/inc/processgrid.h)}{[.cpp](host/src/processgrid.cpp)} | Functions for processing and converting the energy grids    |
+| processligand{[.h](host/inc/processligand.h)}{[.cpp](host/src/processligand.cpp)} | Functions for performing operations in the ligand     |
+| processresult{[.h](host/inc/processresult.h)}{[.cpp](host/src/processresult.cpp)} | Functions for processing docking results  |
+
+**[input](input)**: chemical compounds taken from [PDB](http://www.rcsb.org/pdb/home/home.do).
+
+`FIXME: INCLUDE RANDOMIZED INPUTS`
+
+| Ligan-receptor complex | Description                                                                   |
+|------------------------|-------------------------------------------------------------------------------|
+| [1stp FIXME](http://www.rcsb.org/pdb/explore/explore.do?structureId=1stp) | Structural origins of high-affinity biotin binding to streptavidin     |
+| [3ce3 FIXME](http://www.rcsb.org/pdb/explore/explore.do?structureId=3ce3) | Crystal structure of the tyrosine kinase domain of the hepatocyte growth factor receptor C-MET in complex with a Pyrrolopyridinepyridone based inhibitor    |
+
+
+For both complexes, the containing folder has a similar structure. 
+
+                                     
+
+
+~~**[prebuilt](prebuilt)**: prebuilt images for Linux and Windows.~~
+
+~~**[win](win)**: a Microsoft Visual Studio 2013 solution~~
+
+**[wrapcl](wrapcl)**: custom wrapper functions for OpenCL API calls (compliant to OpenCL 1.2).
+
+| File                 | Description                                                                   |
+|----------------------|-------------------------------------------------------------------------------|
+| BufferObjects{[.h](wrapcl/inc/BufferObjects.h)}{[.cpp](wrapcl/src/BufferObjects.cpp)} | Functions for allocating, mapping, copying, and querying info of buffers |
+| CommandQueues{[.h](wrapcl/inc/CommandQueues.h)}{[.cpp](wrapcl/src/CommandQueues.cpp)} | Functions for creating and querying info of command queues     |
+| [commonMacros.h](wrapcl/inc/commonMacros.h) | Header with defines to enable features and display of info of OpenCL elements (platform, devices, etc)     |
+| Contexts{[.h](wrapcl/inc/Contexts.h)}{[.cpp](wrapcl/src/Contexts.cpp)} | Functions for creating and querying info of contexts    |
+| Devices{[.h](wrapcl/inc/Devices.h)}{[.cpp](wrapcl/src/Devices.cpp)} | Functions for detecting available devices and querying their attributes     |
+| ImportBinary{[.h](wrapcl/inc/ImportBinary.h)}{[.cpp](wrapcl/src/ImportBinary.cpp)} | Functions for loading kernel code and transforming (offline) it into device programs     |
+| ImportSource{[.h](wrapcl/inc/ImportSource.h)}{[.cpp](wrapcl/src/ImportSource.cpp)} | Functions for loading kernel code and transforming (online) it into device programs    |
+| Kernels{[.h](wrapcl/inc/Kernels.h)}{[.cpp](wrapcl/src/Kernels.cpp)} | Functions for setting kernel arguments, dispatching kernels, and querying kernel attributes     |
+| listAttributes{[.h](wrapcl/inc/listAttributes.h)}{[.cpp](wrapcl/src/listAttributes.cpp)} | Definitions of OpenCL attributes    |
+| Platforms{[.h](wrapcl/inc/Platforms.h)}{[.cpp](wrapcl/src/Platforms.cpp)} | Functions for detecting installed platforms and querying their attributes      |
+| Programs{[.h](wrapcl/inc/Programs.h)}{[.cpp](wrapcl/src/Programs.cpp)} | Functions for querying program's info     |
+
+# Compilation
+
+## Basic
+```zsh
+make DEVICE=<TYPE>
+```
+
+| Parameters | Description            | Values                           |
+|:----------:|:----------------------:|:--------------------------------:|
+| `<TYPE>`   | Accelerator chosen     | `CPU`, `GPU`                     |
+
+After successful compilation, the host binary **ocladock_&lt;type&gt;_&lt;N&gt;wi** is placed under [bin](./bin).
+
+| Binary-name portion | Description            | Values                         |
+|:-------------------:|:----------------------:|:------------------------------:|
+| **&lt;type&gt;**    | Accelerator chosen     | `cpu`, `gpu`                   |
+
+## All available options
+```zsh
+make DEVICE=<TYPE> NUMWI=<NWI> CONFIG=<CFG> REPRO=<Y/N>
+```
+| Argument    | Description                           | Possible values                                         |
+|-------------|---------------------------------------|---------------------------------------------------------|
+| DEVICE      | OpenCL device type                    | `<TYPE>`: CPU, GPU                                      |
+| NUMWI       | Number of work items per work group   | `<NWI>` : 16, 32, 64, 128, 256				|
+| CONFIG      | Host configuration                    | `<CFG>` : RELEASE, LDEBUG (_light_), FDEBUG (_full_)    |
+| REPRO (`FIXME`)      | Reproduce results (remove randomness) | `<Y/N>` : YES, NO                                       |
+
+## Configuration file
+Check the configurations in the project's [Makefile FIXME](../Makefile).
+
+# Further reading
+Go to [Index FIXME]().
