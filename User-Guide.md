@@ -104,7 +104,7 @@ Executing docking runs:
 Program run time 8.435 sec
 ```
 
-By default the output log file is written in the current working folder. Examples of output logs can be found under [examples/output FIXME](examples/output/).
+By default the output log file is written in the current working folder. Examples of output logs can be found under [examples/output](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/examples/output/).
 
 ## Supported arguments
 
