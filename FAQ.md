@@ -1,14 +1,14 @@
 # General usage
 
-## How can I get started learning to use AutoDock-GPU?
+## _How can I get started learning to use AutoDock-GPU?_
 
 Best way to start running dockings in no-time is by following the [guideline for users](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Guideline-for-users).
 
-## What was the main motivation for developing AutoDock-GPU?
+## _What was the main motivation for developing AutoDock-GPU?_
 
 Speeding up (the typically-long) AutoDock executions by leveraging the embarrasingly parallelism in its LGA implementation.
 
-## What is the difference between AutoDock-GPU and AutoDock4.2.6?
+## _What is the difference between AutoDock-GPU and AutoDock4.2.6?_
 
 The AutoDock-GPU implementation involves modifications to the original AutoDock4.2.6 functionality in order to better exploit parallel processing, and the execution performance, without negatively affecting the docking quality. These modifications include the following:
 
@@ -17,18 +17,18 @@ The AutoDock-GPU implementation involves modifications to the original AutoDock4
 * (Genetic) selection scheme
 * Specification of program arguments
 
-## Can I run AutoDock-GPU on a CPU machine?
+## _Can I run AutoDock-GPU on a CPU machine?_
 
 Definitely! 
 One of the main program's feature is the functionality portability thanks to its OpenCL implementation.
 
-## Can I run AutoDock-GPU on Windows machine?
+## _Can I run AutoDock-GPU on Windows machine?_
 
 This shoud be possible right away, although this wasn't tested yet.
 
 # Enhancements
 
-## Does AutoDock-GPU support flexible rings?
+## _Does AutoDock-GPU support flexible rings?_
 
 Yes, similarly as in the original AutoDock4.2.6.
 
@@ -36,7 +36,7 @@ Corresponding development will be integrated into the mainline code soon.
 
 # Collaboration and support
 
-## I have ideas for further performance improvements, new features, and other suggestions
+## _I have ideas for further performance improvements, new features, and other suggestions_
 
 Ideas are always welcome! 
 
@@ -44,7 +44,7 @@ If you have ideas or feature request, please add an entry under [issues](https:/
 
 If you want to contribute, please [create a pull request](https://help.github.com/en/articles/creating-a-pull-request).
 
-## I need help for using AutoDock-GPU
+## _I need help for using AutoDock-GPU_
 
 Proceed as [indicated here](https://github.com/ccsb-scripps/AutoDock-GPU/wiki#support).
 
