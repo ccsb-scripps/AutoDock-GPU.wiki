@@ -2,20 +2,15 @@
 
 **How can I get started learning to use AutoDock-GPU?**
 
-Best way to start running dockings is by following:
-
-* [User-Guide](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/User-Guide)
-* [Developer-Guide](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Developer-Guide)
+Best way to start running dockings in no-time is by following the [user guide](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/User-Guide).
 
 **What was the main motivation for developing AutoDock-GPU?**
 
-Speeding up dockings leveraging the embarrasingly parallelism in the AutoDock LGA.
+Speeding up (the typically-long) AutoDock executions by leveraging the embarrasingly parallelism in its LGA implementation.
 
 **What is the difference between AutoDock-GPU and AutoDock4.2.6?**
 
-The AutoDock-GPU implementation involves modifications to the original AutoDock4.2.6 func-
-tionality in order to better exploit parallel processing, and the execution performance, with-
-out negatively affecting the docking quality. These modifications include the following:
+The AutoDock-GPU implementation involves modifications to the original AutoDock4.2.6 functionality in order to better exploit parallel processing, and the execution performance, without negatively affecting the docking quality. These modifications include the following:
 
 * Arithmetic precision
 * Arrangement of data structures
