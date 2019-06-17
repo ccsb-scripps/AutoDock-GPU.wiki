@@ -30,4 +30,4 @@
 **I need help for using AutoDock4-OpenCL**
 
 # Further reading
-Go to [Index FIXME]().
+Go to [Index](https://github.com/ccsb-scripps/AutoDock-GPU/wiki).
