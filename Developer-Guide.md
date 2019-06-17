@@ -76,7 +76,6 @@
 | [1stp](http://www.rcsb.org/pdb/explore/explore.do?structureId=1stp) | Structural origins of high-affinity biotin binding to streptavidin     |
 | [3ce3](http://www.rcsb.org/pdb/explore/explore.do?structureId=3ce3) | Crystal structure of the tyrosine kinase domain of the hepatocyte growth factor receptor C-MET in complex with a Pyrrolopyridinepyridone based inhibitor    |
 
-
 For both complexes, the containing folder has a similar structure. 
      
 **[wrapcl](wrapcl)**: custom wrapper functions for OpenCL API calls (compliant to OpenCL 1.2).
@@ -124,7 +123,7 @@ make DEVICE=<TYPE> NUMWI=<NWI> CONFIG=<CFG> REPRO=<Y/N>
 | REPRO (`FIXME`)      | Reproduce results (remove randomness) | `<Y/N>` : YES, NO                                       |
 
 ## Configuration file
-Check the configurations in the project's [Makefile FIXME](../Makefile).
+Check the configurations in the project's [Makefile](https://github.com/ccsb-scripps/AutoDock-GPU/blob/master/Makefile).
 
 # Further reading
-Go to [Index FIXME]().
+Go to [Index]().
