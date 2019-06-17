@@ -38,6 +38,12 @@ Corresponding development will be integrated into the mainline code soon.
 
 **I have ideas for further performance improvements, new features, and other suggestions**
 
+Ideas are always welcome! 
+
+If you have ideas or feature request, please add an entry under [issues](https://github.com/ccsb-scripps/AutoDock-GPU/issues).
+
+If you want to contribute, please [create a pull request](https://help.github.com/en/articles/creating-a-pull-request).
+
 **I need help for using AutoDock-GPU**
 
 # Further reading
