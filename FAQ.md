@@ -2,7 +2,7 @@
 
 **How can I get started learning to use AutoDock-GPU?**
 
-Best way to start running dockings in no-time is by following the [user guidelines](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Guideline-for-users).
+Best way to start running dockings in no-time is by following the [guideline for users](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Guideline-for-users).
 
 **What was the main motivation for developing AutoDock-GPU?**
 
