@@ -1,18 +1,10 @@
-# Installation
+# Setup
 
-## System requirements
+| Operating system: Linux                  | CPU                          |GPU                                  |
+|:----------------------------------------:|:----------------------------:|:-----------------------------------:|
+|CentOS 6.7 & 6.8 / Ubuntu 14.04 & 16.04   | Intel SDK for OpenCL 2017    | AMD APP SDK v3.0 / CUDA v8.0 & v9.0 |
 
-| Architecture | Operating system                        |
-|:------------:|:---------------------------------------:|
-| Intel x86_64 | CentOS 6.8 / Ubuntu 16.04               |
-
-## Software requirements
-
-| Operating system | CPU accelerator              | GPU accelerator                |
-|:-----------------|:----------------------------:|:------------------------------:|
-| Linux            | Intel SDK for OpenCL 2017    | AMD APP SDK v3.0 / CUDA v10.0  |
-
-Other configurations would likely work as well, but are untested.
+Other environments or configurations likely work as well, but are untested.
 
 ## Before compiling and / or executing
 
@@ -22,12 +14,12 @@ Other configurations would likely work as well, but are untested.
 * Both platforms: `$(LD_LIBRARY_PATH)`
 
 **Explanation**
-* `$(CPU_INCLUDE_PATH)` / `$(GPU_INCLUDE_PATH)`: paths containing the OpenCL header files, i.e. `CL/cl.h`, `CL/cl.hpp`, and `opencl.h`.
-* `$(CPU_LIBRARY_PATH)` / `$(GPU_LIBRARY_PATH)`: paths containing the OpenCL shared library, i.e. `libOpenCL.so`.
+* `$(CPU_INCLUDE_PATH)` / `$(GPU_INCLUDE_PATH)`: paths containing the OpenCL header files, i.e., `CL/cl.h`, `CL/cl.hpp`, and `opencl.h`.
+* `$(CPU_LIBRARY_PATH)` / `$(GPU_LIBRARY_PATH)`: paths containing the OpenCL shared library, i.e., `libOpenCL.so`.
 
 The following environment variables are _usually_ set by the corresponding driver installer: `$INTELOCLSDKROOT`, `$AMDAPPSDKROOT`, and `$CUDAROOT`. 
 
-If they are defined, they can be used to set the required include and library paths:
+If they are defined, they can be used to set the required include and library paths, e.g.,:
 
 ```zsh
 % echo $INTELOCLSDKROOT
@@ -53,7 +45,7 @@ If they are defined, they can be used to set the required include and library pa
 % export GPU_LIBRARY_PATH=$CUDAROOT/lib64
 ```
 
-## Compilation
+# Compilation
 
 The basic compilation requires the specify the target accelerator:
 
@@ -75,7 +67,9 @@ After successful compilation, the host binary **ocladock_&lt;type&gt;_&lt;N&gt;w
 
 ## Basic
 ```zsh
-./bin/ocladock_<type>_<N>wi -ffile <receptor>.maps.fld -lfile <ligand>.pdbqt
+./bin/ocladock_<type>_<N>wi \
+-ffile <protein>.maps.fld \
+-lfile <ligand>.pdbqt
 ```
 | Mandatory options | Description   | Value                     |
 |:-----------------:|:-------------:|:-------------------------:|
@@ -83,10 +77,31 @@ After successful compilation, the host binary **ocladock_&lt;type&gt;_&lt;N&gt;w
 | -lfile            |Ligand file    |&lt;ligand&gt;.pdbqt       |
 
 ## Example
-```zsh
-./bin/ocladock_gpu_64wi -ffile ./FIXME/1stp_receptor.maps.fld -lfile ./FIXME/1stp_ligand.pdbqt
 
-<ADD OUTPUT>
+Input:
+
+```zsh
+./bin/ocladock_gpu_64wi \
+-ffile ./input/1stp/derived/1stp_protein.maps.fld \
+-lfile ./input/1stp/derived/1stp_ligand.pdbqt
+```
+
+Output:
+
+```zsh
+OCLADock version: sd-tsri-147-ga5587b1026e44a39bb7614ce057959970aef3483
+
+Kernel source used for development:      ./device/calcenergy.cl                  
+Kernel string used for building:         ./host/inc/stringify.h                  
+Kernel compilation flags:                 -I ./device -I ./common -DN64WI        
+Local-search chosen method is: Solis-Wets (sw)
+
+Executing docking runs:
+        20%        40%       60%       80%       100%
+---------+---------+---------+---------+---------+
+**************************************************
+
+Program run time 8.435 sec
 ```
 
 By default the output log file is written in the current working folder. Examples of output logs can be found under [examples/output FIXME](examples/output/).
