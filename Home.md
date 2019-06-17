@@ -18,10 +18,10 @@ One of these methods, **ADADELTA**, has proven to **increase significantly the d
 
 AutoDock-GPU is released under the GNU GPLv2 license. The text of the license can be found [here](https://github.com/ccsb-scripps/AutoDock-GPU/blob/master/LICENSE).
 
-# Manual
+# Guidelines
 
-* [For users](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/User-Guide)
-* [For developers](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Developer-Guide)
+* [Users](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Guideline-for-users)
+* [Developers](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Guideline-for-developers)
 
 
 # Citation
