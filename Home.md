@@ -2,15 +2,26 @@
 
 Welcome to the AutoDock-GPU wiki!
 
-This is based on https://ccsb.scripps.edu/autodock/
+AutoDock-GPU is an OpenCL implementation of AutoDock LGA. 
+
+Main project is hosted under https://ccsb.scripps.edu/autodock
 
 # Features
 
+It leverages the embarrasingly parallelism of AutoDock LGA, by processing ligand-receptor poses in parallel over multiple compute units.
+
+Besides the legacy Solis-Wets local search method, **AutoDock-GPU adds newly implemented local-search methods based on gradients of the scoring function**. 
+
+One of these methods, **ADADELTA**, has proven to **increase significantly the docking quality in terms of RMSDs and scores**.
+
 # License
 
-AutoDock4-OpenCL is released under the GNU GPLv2 license. The text of the license can be found [here](https://github.com/ccsb-scripps/AutoDock-GPU/blob/master/LICENSE).
+AutoDock-GPU is released under the GNU GPLv2 license. The text of the license can be found [here](https://github.com/ccsb-scripps/AutoDock-GPU/blob/master/LICENSE).
 
 # Manual
+
+* [For users](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/User-Guide)
+* [For developers](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Developer-Guide)
 
 
 # Citation
