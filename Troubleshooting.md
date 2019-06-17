@@ -25,4 +25,4 @@ For example, the shared library for an AMD GPU accelerator might be located out 
 **Check vendor specific guidelines to setup both OpenCL platform correctly!**
 
 # Further reading
-Go to [Index FIXME]().
+Go to [Index](https://github.com/ccsb-scripps/AutoDock-GPU/wiki).
