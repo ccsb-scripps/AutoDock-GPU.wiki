@@ -108,21 +108,22 @@ By default the output log file is written in the current working folder. Example
 
 ## Supported arguments
 
-| Argument | Description                  | Default value |
-|:---------|:-----------------------------|--------------:|
-| -nrun    | # Docking runs               | 1             |
-| -nev     | # Energy evaluations         | 2500000       |
-| -ngen    | # Generations                | 27000         |
-| -lsit    | # Local-search iterations (max.) | 300       |
-| -psize   | Population size              | 150           |
-| -mrat    | Mutation rate                | 2 (%)         |
-| -crat    | Crossover rate               | 80 (%)        |
-| -lsrat   | Local-search rate            | 6 (%)         |
-| -trat    | Tournament rate              | 60 (%)        |
-| -resnam  | Name for docking output log  | "docking"     |
-| -hsym    | Handle symmetry in RMSD calc.| 1             |
+| Argument | Description                                  | Default value   |
+|:---------|:---------------------------------------------|----------------:|
+| -nrun    | # LGA runs                                   | 1               |
+| -nev     | # Score evaluations (max.) per LGA run       | 2500000         |
+| -ngen    | # Generations (max.) per LGA run             | 27000           |
+| -lsmet   | Local-search method                          | sw (Solis-Wets) |
+| -lsit    | # Local-search iterations (max.)             | 300             |
+| -psize   | Population size                              | 150             |
+| -mrat    | Mutation rate                                | 2 (%)           |
+| -crat    | Crossover rate                               | 80 (%)          |
+| -lsrat   | Local-search rate                            | 6 (%)           |
+| -trat    | Tournament (selection) rate                  | 60 (%)          |
+| -resnam  | Name for docking output log                  | _"docking"_     |
+| -hsym    | Handle symmetry in RMSD calc.                | 1               |
 
-For a complete list of available arguments and their default values, check: [getparameters.cpp](https://github.com/ccsb-scripps/AutoDock-GPU/blob/master/host/src/getparameters.cpp).
+For a complete list of available arguments and their default values, check [getparameters.cpp](https://github.com/ccsb-scripps/AutoDock-GPU/blob/master/host/src/getparameters.cpp).
 
 # Further reading
 
