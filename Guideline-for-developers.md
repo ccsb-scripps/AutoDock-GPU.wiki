@@ -25,18 +25,18 @@
 10 directories, 8 files
 ```
 
-**[bin](bin)**: Linux binary files are placed here once compiled.
+**[bin](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/bin)**: Linux binary files are placed here once compiled.
 
 | File                     | Description                                                                             |
 |--------------------------|-----------------------------------------------------------------------------------------|
 | `ocladock_<type>_<N>wi`  | Binary file for `<type>` (cpu, gpu) device with `<N>` (16, 32, 64, 128, 256) work items |
 
-**[common](common)**: common header files for host and device.
+**[common](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/common)**: common header files for host and device.
 
 | File                | Description                                                                       |
 |---------------------|-----------------------------------------------------------------------------------|
-| [calcenergy_basic.h](common/calcenergy_basic.h)  | Basic defines and macros for energy calculation      |
-| [defines.h](common/defines.h)           | Basic defines for energy calculation and kernels optimization |
+| [calcenergy_basic.h](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/common/calcenergy_basic.h)  | Basic defines and macros for energy calculation      |
+| [defines.h](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/common/defines.h)           | Basic defines for energy calculation and kernels optimization |
 
 **[device](device)**: source files containing kernels.
 
