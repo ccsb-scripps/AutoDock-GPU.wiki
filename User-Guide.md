@@ -122,8 +122,8 @@ By default the output log file is written in the current working folder. Example
 | -resnam  | Name for docking output log  | "docking"     |
 | -hsym    | Handle symmetry in RMSD calc.| 1             |
 
-For a complete list of available arguments and their default values, check: [getparameters.cpp FIXME](host/src/getparameters.cpp).
+For a complete list of available arguments and their default values, check: [getparameters.cpp](https://github.com/ccsb-scripps/AutoDock-GPU/blob/master/host/src/getparameters.cpp).
 
 # Further reading
 
-Go to [Index FIXME](doc/readme/home.md).
+Go to [Index]().
