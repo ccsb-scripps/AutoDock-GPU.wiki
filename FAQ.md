@@ -1,22 +1,43 @@
 # General usage
 
-1. **How can I get started learning to use AutoDock-GPU?**
+**How can I get started learning to use AutoDock-GPU?**
 
-2. **What was the main motivation for developing AutoDock-GPU?**
+Best way to start running dockings is by following:
 
-3. **What is the difference between AutoDock-GPU and AutoDock4?**
+* [User-Guide](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/User-Guide)
+* [Developer-Guide](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Developer-Guide)
 
-4. **What are the limitations of AutoDock-GPU?**
+**What was the main motivation for developing AutoDock-GPU?**
 
-5. **Can I run AutoDock-GPU on a CPU machine?**
+Speeding up dockings leveraging the embarrasingly parallelism in the AutoDock LGA.
 
-6. **Can I run AutoDock-GPU on Windows machine?**
+**What is the difference between AutoDock-GPU and AutoDock4.2.6?**
+
+The AutoDock-GPU implementation involves modifications to the original AutoDock4.2.6 func-
+tionality in order to better exploit parallel processing, and the execution performance, with-
+out negatively affecting the docking quality. These modifications include the following:
+
+* Arithmetic precision
+* Arrangement of data structures
+* (Genetic) selection scheme
+* Specification of program arguments
+
+**Can I run AutoDock-GPU on a CPU machine?**
+
+Definitely! 
+One of the main program's feature is the functionality portability thanks to its OpenCL implementation.
+
+**Can I run AutoDock-GPU on Windows machine?**
+
+This shoud be possible right away, although this wasn't tested yet.
 
 # Enhancements
 
-1. **Does AutoDock4-OpenCL support flexible rings?**
+**Does AutoDock-GPU support flexible rings?**
 
+Yes, similarly as in the original AutoDock4.2.6.
 
+Corresponding development will be integrated into the mainline code soon.
 
 # Collaboration and support
 
