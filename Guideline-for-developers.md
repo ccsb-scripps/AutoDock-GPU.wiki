@@ -35,41 +35,41 @@
 
 | File                | Description                                                                       |
 |---------------------|-----------------------------------------------------------------------------------|
-| [calcenergy_basic.h](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/common/calcenergy_basic.h)  | Basic defines and macros for energy calculation      |
-| [defines.h](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/common/defines.h)           | Basic defines for energy calculation and kernels optimization |
+| calcenergy_basic.h  | Basic defines and macros for energy calculation      |
+| defines.h           | Basic defines for energy calculation and kernels optimization |
 
-**[device](device)**: source files containing kernels.
-
-| File                 | Description                                                                   |
-|----------------------|-------------------------------------------------------------------------------|
-| [auxiliary_genetic.cl](device/auxiliary_genetic.cl) | Auxiliary functions for energy calculation     |
-| [calcenergy.cl](device/calcenergy.cl)   | Main function for score (binding energy) calculation                        |
-| [calcgradient.cl](device/calcgradient.cl)   | Main function for gradient calculation                 |
-| [calcMergedEneGrad.cl](device/calcMergedEneGrad.cl)   | Score and gradient merged calculation        |
-| [kernel1.cl](device/kernel1.cl) | `gpu_calc_initpop`: calculates the scores of initial population    |
-| [kernel2.cl](device/kernel2.cl) | `gpu_sum_evals`: sums the evaluation counter states                |
-| [kernel3.cl](device/kernel3.cl) | `perform_LS`: performs the Solis-Wets local search                 |
-| [kernel4.cl](device/kernel4.cl) | `gpu_gen_and_eval_newpops`: performs the genetic generation or global search |
-| [kernel_sd.cl](device/kernel_sd.cl) | `gradient_minSD`: performs the Steepest-Descent local search        |
-| [kernel_fire.cl](device/kernel_fire.cl) | `gradient_minFire`: performs the Steepest-Descent local search   |                                           
-| [kernel_ad.cl](device/kernel_ad.cl) | `gradient_minAD`: performs the ADADELTA local search           |  
-
-**[examples/output](examples/output)**: examples of docking log files.
-
-**[host](host)**: host source files.
+**[device](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/device)**: source files containing kernels.
 
 | File                 | Description                                                                   |
 |----------------------|-------------------------------------------------------------------------------|
-| calcenergy{[.h](host/inc/calcenergy.h)}{[.cpp](host/src/calcenergy.cpp)} | Auxiliary functions for parallel energy-calculation     |
-| getparameters{[.h](host/inc/getparameters.h)}{[.cpp](host/src/getparameters.cpp)}| Functions for processing program input arguments   |
-| miscellaneous{[.h](host/inc/miscellaneous.h)}{[.cpp](host/src/miscellaneous.cpp)} | General-purpose functions    |
-| [main.cpp](host/src/main.cpp) | Main source file     |
-| performdocking{[.h](host/inc/performdocking.h)}{[.cpp](host/src/performdocking.cpp)} | Entry point for OpenCL-platform setup and kernels execution    |
-| processgrid{[.h](host/inc/processgrid.h)}{[.cpp](host/src/processgrid.cpp)} | Functions for processing and converting the energy grids    |
-| processligand{[.h](host/inc/processligand.h)}{[.cpp](host/src/processligand.cpp)} | Functions for performing operations in the ligand     |
-| processresult{[.h](host/inc/processresult.h)}{[.cpp](host/src/processresult.cpp)} | Functions for processing docking results  |
+| auxiliary_genetic.cl | Auxiliary functions for energy calculation                                    |
+| calcenergy.cl        | Main function for score (binding energy) calculation                          |
+| calcgradient.cl      | Main function for gradient calculation                                        |
+| calcMergedEneGrad.cl | Score and gradient merged calculation                                         |
+| kernel1.cl           | `gpu_calc_initpop`: calculates the scores of initial population               |
+| kernel2.cl           | `gpu_sum_evals`: sums the evaluation counter states                           |
+| kernel3.cl           | `perform_LS`: performs the Solis-Wets local search                            |
+| kernel4.cl           | `gpu_gen_and_eval_newpops`: performs the genetic generation or global search  |
+| kernel_sd.cl         | `gradient_minSD`: performs the Steepest-Descent local search                  |
+| kernel_fire.cl       | `gradient_minFire`: performs the Steepest-Descent local search                |                                           
+| kernel_ad.cl         | `gradient_minAD`: performs the ADADELTA local search                          |  
 
-**[input](input)**: chemical compounds taken from [PDB](http://www.rcsb.org/pdb/home/home.do).
+**[examples/output](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/examples/output)**: examples of docking log files.
+
+**[host](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/host)**: host source files.
+
+| File                 | Description                                                                   |
+|----------------------|-------------------------------------------------------------------------------|
+| calcenergy{.h}{.cpp}    | Auxiliary functions for parallel energy-calculation                        |
+| getparameters{.h}{.cpp} | Functions for processing program input arguments                           |
+| miscellaneous{.h}{.cpp} | General-purpose functions                                                  |
+| main.cpp                | Main source file                                                           |
+| performdocking{.h}{.cpp}| Entry point for OpenCL-platform setup and kernels execution                |
+| processgrid{.h}{.cpp}   | Functions for processing and converting the energy grids                   |
+| processligand{.h}{.cpp} | Functions for performing operations in the ligand                          |
+| processresult{.h}{.cpp} | Functions for processing docking results                                   |
+
+**[input](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/input)**: chemical compounds taken from [PDB](http://www.rcsb.org/pdb/home/home.do).
 
 | Ligan-receptor complex | Description                                                                   |
 |------------------------|-------------------------------------------------------------------------------|
@@ -78,7 +78,7 @@
 
 For both complexes, the containing folder has a similar structure. 
      
-**[wrapcl](wrapcl)**: custom wrapper functions for OpenCL API calls (compliant to OpenCL 1.2).
+**[wrapcl](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/wrapcl)**: custom wrapper functions for OpenCL API calls (compliant to OpenCL 1.2).
 
 | File                 | Description                                                                   |
 |----------------------|-------------------------------------------------------------------------------|
