@@ -126,4 +126,4 @@ make DEVICE=<TYPE> NUMWI=<NWI> CONFIG=<CFG> REPRO=<Y/N>
 Check the configurations in the project's [Makefile](https://github.com/ccsb-scripps/AutoDock-GPU/blob/master/Makefile).
 
 # Further reading
-Go to [Index]().
+Go to [Index](../).
