@@ -4,6 +4,7 @@
 % tree  -L 1
 .
 ├── add_preamble_license.sh
+├── bin
 ├── common
 ├── device
 ├── doc
@@ -21,7 +22,7 @@
 ├── win
 └── wrapcl
 
-9 directories, 8 files
+10 directories, 8 files
 ```
 
 **[bin](bin)**: Linux binary files are placed here once compiled.
