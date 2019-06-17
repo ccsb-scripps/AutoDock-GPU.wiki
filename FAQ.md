@@ -2,7 +2,7 @@
 
 **How can I get started learning to use AutoDock-GPU?**
 
-Best way to start running dockings in no-time is by following the [user guide](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/User-Guide).
+Best way to start running dockings in no-time is by following the [user guidelines](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Guideline-for-users).
 
 **What was the main motivation for developing AutoDock-GPU?**
 
@@ -49,4 +49,4 @@ If you want to contribute, please [create a pull request](https://help.github.co
 Proceed as [indicated here](https://github.com/ccsb-scripps/AutoDock-GPU/wiki#support).
 
 # Further reading
-Go to [Index](https://github.com/ccsb-scripps/AutoDock-GPU/wiki).
+Go to [Wiki home](https://github.com/ccsb-scripps/AutoDock-GPU/wiki).
