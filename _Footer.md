@@ -1,1 +1,1 @@
-AutoDock4-OpenCL: Accelerating AutoDock4 with GPUs and gradient-based local search.
+AutoDock-GPU: AutoDock for GPUs using OpenCL.
