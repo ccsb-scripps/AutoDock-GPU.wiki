@@ -43,17 +43,18 @@
 | File                 | Description                                                                   |
 |----------------------|-------------------------------------------------------------------------------|
 | [auxiliary_genetic.cl](device/auxiliary_genetic.cl) | Auxiliary functions for energy calculation     |
-| [calcenergy.cl](device/calcenergy.cl)   | Main function for energy calculation                       |
-| [kernel1.cl](device/kernel1.cl) | `gpu_calc_initpop`: calculates the energy of initial population    |
+| [calcenergy.cl](device/calcenergy.cl)   | Main function for score (binding energy) calculation                        |
+| [calcgradient.cl](device/calcgradient.cl)   | Main function for gradient calculation                 |
+| [calcMergedEneGrad.cl](device/calcMergedEneGrad.cl)   | Score and gradient merged calculation        |
+| [kernel1.cl](device/kernel1.cl) | `gpu_calc_initpop`: calculates the scores of initial population    |
 | [kernel2.cl](device/kernel2.cl) | `gpu_sum_evals`: sums the evaluation counter states                |
-| [kernel3.cl](device/kernel3.cl) | `perform_LS`: performs the local search                            |
-| [kernel4.cl](device/kernel4.cl) | `gpu_gen_and_eval_newpops`: performs the genetic generation        |
-| [calcgradient.cl](device/calcgradient.cl)                                |                                                                    | [kernel_sd.cl FIXME](device/)   |                                                                    |
-| [kernel_fire.cl FIXME](device/) |                                                                    |         | [kernel_ad.cl FIXME](device/)   |                                                                    |
+| [kernel3.cl](device/kernel3.cl) | `perform_LS`: performs the Solis-Wets local search                 |
+| [kernel4.cl](device/kernel4.cl) | `gpu_gen_and_eval_newpops`: performs the genetic generation or global search |
+| [kernel_sd.cl](device/kernel_sd.cl) | `gradient_minSD`: performs the Steepest-Descent local search        |
+| [kernel_fire.cl](device/kernel_fire.cl) | `gradient_minFire`: performs the Steepest-Descent local search   |                                           
+| [kernel_ad.cl](device/kernel_ad.cl) | `gradient_minAD`: performs the ADADELTA local search           |  
 
-~~**[doc](doc)**: documentation files.~~ -> `FIXME-> WITH WIKI THESE MIGHT NOT BE NEEDED ANYMORE`
-
-~~**[examples/output](examples/output)**: examples of docking log files.~~
+**[examples/output](examples/output)**: examples of docking log files.
 
 **[host](host)**: host source files.
 
@@ -70,23 +71,14 @@
 
 **[input](input)**: chemical compounds taken from [PDB](http://www.rcsb.org/pdb/home/home.do).
 
-`FIXME: INCLUDE RANDOMIZED INPUTS`
-
 | Ligan-receptor complex | Description                                                                   |
 |------------------------|-------------------------------------------------------------------------------|
-| [1stp FIXME](http://www.rcsb.org/pdb/explore/explore.do?structureId=1stp) | Structural origins of high-affinity biotin binding to streptavidin     |
-| [3ce3 FIXME](http://www.rcsb.org/pdb/explore/explore.do?structureId=3ce3) | Crystal structure of the tyrosine kinase domain of the hepatocyte growth factor receptor C-MET in complex with a Pyrrolopyridinepyridone based inhibitor    |
+| [1stp](http://www.rcsb.org/pdb/explore/explore.do?structureId=1stp) | Structural origins of high-affinity biotin binding to streptavidin     |
+| [3ce3](http://www.rcsb.org/pdb/explore/explore.do?structureId=3ce3) | Crystal structure of the tyrosine kinase domain of the hepatocyte growth factor receptor C-MET in complex with a Pyrrolopyridinepyridone based inhibitor    |
 
 
 For both complexes, the containing folder has a similar structure. 
-
-                                     
-
-
-~~**[prebuilt](prebuilt)**: prebuilt images for Linux and Windows.~~
-
-~~**[win](win)**: a Microsoft Visual Studio 2013 solution~~
-
+     
 **[wrapcl](wrapcl)**: custom wrapper functions for OpenCL API calls (compliant to OpenCL 1.2).
 
 | File                 | Description                                                                   |
