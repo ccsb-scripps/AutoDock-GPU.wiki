@@ -2,7 +2,7 @@ When you don't know what to do ...
 
 # Installation
 
-In case the above vendor-specific variables are not defined at all or not set as in the previous examples, then resolve them manually.
+In case the above vendor-specific variables are not defined at all or not set as in the [guides](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/User-Guide), then resolve them manually.
 
 For example, the shared library for an AMD GPU accelerator might be located out of the path defined by `$AMDAPPSDKROOT`. In that case, it could be found this way:
 
