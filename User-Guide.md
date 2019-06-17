@@ -126,4 +126,4 @@ For a complete list of available arguments and their default values, check: [get
 
 # Further reading
 
-Go to [Index]().
+Go to [Index](https://github.com/ccsb-scripps/AutoDock-GPU/wiki).
