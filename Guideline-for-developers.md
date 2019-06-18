@@ -120,7 +120,6 @@ make DEVICE=<TYPE> NUMWI=<NWI> CONFIG=<CFG> REPRO=<Y/N>
 | DEVICE      | OpenCL device type                    | `<TYPE>`: CPU, GPU                                      |
 | NUMWI       | Number of work items per work group   | `<NWI>` : 16, 32, 64, 128, 256				|
 | CONFIG      | Host configuration                    | `<CFG>` : RELEASE, LDEBUG (_light_), FDEBUG (_full_)    |
-| REPRO (`FIXME`)      | Reproduce results (remove randomness) | `<Y/N>` : YES, NO                                       |
 
 ## Configuration file
 Check the configurations in the project's [Makefile](https://github.com/ccsb-scripps/AutoDock-GPU/blob/master/Makefile).
