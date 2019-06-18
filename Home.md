@@ -28,7 +28,7 @@ AutoDock-GPU is released under the GNU GPLv2 license. The text of the license ca
 
 A paper describing the OpenCL implementation of AutoDock4 was published in [`ADD JOURNAL`], in [`ADD DATE`].
 
-If you find AutoDock4-OpenCL useful for your work, please cite it as:
+If you find AutoDock-GPU useful for your work, please cite it as:
 
 ```
 HERE ADD THE EVENTUAL BIBTEX
