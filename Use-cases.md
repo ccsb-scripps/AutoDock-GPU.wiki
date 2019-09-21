@@ -1,6 +1,6 @@
 # Success stories
 
-Here we list and briefly describe use cases using AutoDock-GPU.
+Here we list use cases of AutoDock-GPU.
 
 # Further reading
 Go to [Wiki home](https://github.com/ccsb-scripps/AutoDock-GPU/wiki).
