@@ -8,11 +8,11 @@ Main project is hosted under https://ccsb.scripps.edu/autodock
 
 # Features
 
-It leverages the embarrasingly parallelism of AutoDock LGA, by processing ligand-receptor poses in parallel over multiple compute units.
+AutoDock-GPU leverages the embarrassingly parallelism of AutoDock LGA, by processing ligand-receptor poses in parallel over multiple compute units on a GPU device.
 
 Besides the legacy Solis-Wets local search method, **AutoDock-GPU adds newly implemented local-search methods based on gradients of the scoring function**. 
 
-One of these methods, **ADADELTA**, has proven to **increase significantly the docking quality in terms of RMSDs and scores**.
+One of these methods, **ADADELTA**, has proven to **increase significantly the docking quality in terms of scores and RMSDs**.
 
 # License
 
@@ -26,12 +26,19 @@ AutoDock-GPU is released under the GNU GPLv2 license. The text of the license ca
 
 # Citation
 
-A paper describing the OpenCL implementation of AutoDock4 was published in [`ADD JOURNAL`], in [`ADD DATE`].
+A paper describing the OpenCL implementation and evaluation of AutoDock-GPU was uploaded as a _preprint_ in `ChemRXiv`.
 
 If you find AutoDock-GPU useful for your work, please cite it as:
 
-```
-HERE ADD THE EVENTUAL BIBTEX
+```bibtex
+@article{AutoDock-GPU,
+author = "Santos-Martins, Diogo and Solis-Vasquez, Leonardo and Koch, Andreas and Forli, Stefano",
+title  = "{Accelerating AutoDock4 with GPUs and Gradient-Based Local Search}",
+year   = "2019",
+month  = "8",
+url    = "https://chemrxiv.org/articles/Accelerating_AutoDock4_with_GPUs_and_Gradient-Based_Local_Search/9702389",
+doi    = "10.26434/chemrxiv.9702389.v1"
+}
 ```
 
 # Support
