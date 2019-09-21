@@ -4,7 +4,7 @@ When you don't know what to do ...
 
 In case vendor-specific variables (e.g., `$AMDAPPSDKROOT`) are utilized for the OpenCL setup specified in [the user guideline](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Guideline-for-users#before-compiling-and--or-executing), make sure they are correctly defined. Otherwise, resolve their definition manually.
 
-For example, the shared library for an AMD GPU accelerator might be located out of the path defined by `$AMDAPPSDKROOT`. In that case, it could be found this way:
+For example, the shared library for an AMD GPU accelerator might be located in a different path to that defined by `$AMDAPPSDKROOT`. In that case, it could be found this way:
 
 ```zsh
 % echo $AMDAPPSDKROOT
