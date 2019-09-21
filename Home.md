@@ -50,5 +50,5 @@ If you encounter any issues or have any questions, please use any of the followi
 
 You can also contact the main developers via email:
 
-* Diogo Santos Martins: diogom@scripps.edu 
+* Diogo Santos-Martins: diogom@scripps.edu 
 * Leonardo Solis-Vasquez: solis@esa.tu-darmstadt.de
