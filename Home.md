@@ -4,7 +4,7 @@ Welcome to the AutoDock-GPU wiki!
 
 AutoDock-GPU is an OpenCL implementation of AutoDock LGA. 
 
-Main project is hosted under https://ccsb.scripps.edu/autodock
+Main project is hosted under: https://ccsb.scripps.edu/autodock
 
 # Features
 
