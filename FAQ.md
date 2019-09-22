@@ -21,10 +21,11 @@ The AutoDock-GPU implementation involves modifications to the original AutoDock4
 
 For details, read [the article](https://github.com/ccsb-scripps/AutoDock-GPU/wiki#citation) describing the implementation details of AutoDock-GPU.
 
-## _Can I run AutoDock-GPU on a CPU machine?_
+## _Can I run AutoDock-GPU on a multi-core CPU machine?_
 
 Definitely! 
-One of the main program's feature is the functionality portability thanks to its OpenCL implementation.
+
+One of the main program's feature is the functionality portability thanks to its OpenCL-based implementation.
 
 ## _Can I run AutoDock-GPU on Windows machine?_
 
