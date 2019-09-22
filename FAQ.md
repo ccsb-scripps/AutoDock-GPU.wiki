@@ -51,7 +51,7 @@ If you want to contribute, please [create a pull request](https://help.github.co
 
 ## _I need help for using AutoDock-GPU_
 
-Proceed as [indicated here](https://github.com/ccsb-scripps/AutoDock-GPU/wiki#support).
+Proceed as indicated [here](https://github.com/ccsb-scripps/AutoDock-GPU/wiki#support).
 
 # Further reading
 Go to [Wiki home](https://github.com/ccsb-scripps/AutoDock-GPU/wiki).
