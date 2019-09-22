@@ -16,7 +16,7 @@ The AutoDock-GPU implementation involves modifications to the original AutoDock4
 
 * Arithmetic precision
 * Arrangement of data structures
-* (Genetic) selection scheme
+* Genetic selection scheme
 * Specification of program arguments
 
 For details, please read [this paper](https://github.com/ccsb-scripps/AutoDock-GPU/wiki#citation).
