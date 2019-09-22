@@ -16,7 +16,7 @@ One of these methods, **ADADELTA**, has proven to **increase significantly the d
 
 # License
 
-AutoDock-GPU is released under the GNU GPLv2 license. See [license](https://github.com/ccsb-scripps/AutoDock-GPU/blob/master/LICENSE).
+AutoDock-GPU is released under the [GNU GPLv2 license](https://github.com/ccsb-scripps/AutoDock-GPU/blob/master/LICENSE).
 
 # Guidelines
 
