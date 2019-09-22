@@ -2,11 +2,11 @@
 
 ## _How can I get started using AutoDock-GPU?_
 
-Best way to start running dockings in no-time is by following the [guideline for users](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Guideline-for-users).
+Best way to start running dockings using AutoDock-GPU in no-time is by following the [guideline for users](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Guideline-for-users).
 
 ## _What was the main motivation for developing AutoDock-GPU?_
 
-Speeding up (the typically-long) AutoDock executions by leveraging the embarrasingly parallelism in its LGA implementation. 
+Speeding up (the typically-long) AutoDock executions by leveraging the embarrassingly parallelism in its LGA implementation. 
 
 Preliminary development was part of the [OCLADock](https://git.esa.informatik.tu-darmstadt.de/docking/ocladock) project.
 
