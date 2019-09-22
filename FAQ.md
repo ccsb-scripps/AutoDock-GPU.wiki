@@ -1,6 +1,6 @@
 # General usage
 
-## _How can I get started learning to use AutoDock-GPU?_
+## _How can I get started using AutoDock-GPU?_
 
 Best way to start running dockings in no-time is by following the [guideline for users](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Guideline-for-users).
 
