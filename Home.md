@@ -32,12 +32,12 @@ If you find AutoDock-GPU useful for your work, please cite it as:
 
 ```bibtex
 @article{AutoDock-GPU,
-author = "Santos-Martins, Diogo and Solis-Vasquez, Leonardo and Koch, Andreas and Forli, Stefano",
-title  = "{Accelerating AutoDock4 with GPUs and Gradient-Based Local Search}",
-year   = "2019",
-month  = "8",
-url    = "https://chemrxiv.org/articles/Accelerating_AutoDock4_with_GPUs_and_Gradient-Based_Local_Search/9702389",
-doi    = "10.26434/chemrxiv.9702389.v1"
+ author = "Santos-Martins, Diogo and Solis-Vasquez, Leonardo and Koch, Andreas and Forli, Stefano",
+ title  = "{Accelerating AutoDock4 with GPUs and Gradient-Based Local Search}",
+ year   = "2019",
+ month  = "8",
+ url    = "https://chemrxiv.org/articles/Accelerating_AutoDock4_with_GPUs_and_Gradient-Based_Local_Search/9702389",
+ doi    = "10.26434/chemrxiv.9702389.v1"
 }
 ```
 
