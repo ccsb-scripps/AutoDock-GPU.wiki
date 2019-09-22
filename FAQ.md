@@ -19,7 +19,7 @@ The AutoDock-GPU implementation involves modifications to the original AutoDock4
 * Genetic selection scheme
 * Specification of program arguments
 
-For details, please read [this paper](https://github.com/ccsb-scripps/AutoDock-GPU/wiki#citation).
+For details, read [the article](https://github.com/ccsb-scripps/AutoDock-GPU/wiki#citation) describing the implementation details of AutoDock-GPU.
 
 ## _Can I run AutoDock-GPU on a CPU machine?_
 
