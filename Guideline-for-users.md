@@ -1,10 +1,14 @@
 # Setup
 
+First of all, make sure that OpenCL drivers have been installed for the target accelerator platform in your system.
+
+The following configuration has worked smoothly. Other environments or configurations might work as well, but are untested.
+
 | Operating system: Linux                  | CPU                          |GPU                                  |
 |:----------------------------------------:|:----------------------------:|:-----------------------------------:|
 |CentOS 6.7 & 6.8 / Ubuntu 14.04 & 16.04   | Intel SDK for OpenCL 2017    | AMD APP SDK v3.0 / CUDA v8.0 & v9.0 |
 
-Other environments or configurations likely work as well, but are untested.
+
 
 ## Before compiling and / or executing
 
