@@ -23,10 +23,9 @@ AutoDock-GPU is released under the [GNU GPLv2 license](https://github.com/ccsb-s
 * [Users](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Guideline-for-users)
 * [Developers](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Guideline-for-developers)
 
-
 # Citation
 
-A paper describing the OpenCL implementation and evaluation of AutoDock-GPU was uploaded as a _preprint_ in `ChemRxiv`.
+A paper describing the OpenCL implementation and evaluation of AutoDock-GPU was uploaded as a _preprint_ in `ChemRxiv`. 
 
 If you find AutoDock-GPU useful for your work, please cite it as:
 
@@ -40,6 +39,8 @@ If you find AutoDock-GPU useful for your work, please cite it as:
  doi    = "10.26434/chemrxiv.9702389.v1"
 }
 ```
+
+A full list of publications is available [here](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Publications).
 
 # Support
 
