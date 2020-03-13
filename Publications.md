@@ -12,5 +12,7 @@
 
 - [Solis-Vasquez 2019] Leonardo Solis-Vasquez. **Accelerating Molecular Docking by Parallelized Heterogeneous Computing - A Case Study of Performance, Quality of Results, and Energy-Efficiency using CPUs, GPUs, and FPGAs**. PhD thesis. [[TUprints, 2019]](https://tuprints.ulb.tu-darmstadt.de/9288/)
 
+- [Solis-Vasquez 2020] Leonardo Solis-Vasquez, Diogo Santos-Martins, Andreas Koch, Stefano Forli. **Evaluating the Energy Efficiency of OpenCL-accelerated AutoDock Molecular Docking**. [[28th Euromicro International Conference on Parallel, Distributed and Network-Based Processing (_**to be published**_), 2020]]()
+
 # Further reading
 Go to [Wiki home](https://github.com/ccsb-scripps/AutoDock-GPU/wiki).
