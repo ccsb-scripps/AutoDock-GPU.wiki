@@ -53,3 +53,4 @@ You can also contact the main developers via email:
 
 * Diogo Santos-Martins: diogom@scripps.edu 
 * Leonardo Solis-Vasquez: solis@esa.tu-darmstadt.de
+* Andreas Tillack
