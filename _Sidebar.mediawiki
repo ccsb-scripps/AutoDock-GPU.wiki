@@ -1,5 +1,5 @@
 '''Contents'''
 * [[Home | AutoDock-GPU Wiki]]
-* [[Guidelines]]
-** [[Home | Users]]
-** [[Home | Developers]]
+* Guidelines
+** [[Guideline-for-users | Users]]
+** [[Guideline-for-developers | Developers]]
