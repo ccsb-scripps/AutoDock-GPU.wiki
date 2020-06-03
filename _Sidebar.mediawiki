@@ -3,3 +3,4 @@
 * Guidelines
 ** [[Guideline-for-users | Users]]
 ** [[Guideline-for-developers | Developers]]
+* [[FAQ | FAQ]]
