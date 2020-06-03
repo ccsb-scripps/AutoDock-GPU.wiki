@@ -6,6 +6,6 @@ Under construction.
 
 ## Before Sending a pull request
 
-
-# Further
+# Further reading
+Go to [Wiki home](https://github.com/ccsb-scripps/AutoDock-GPU/wiki).
 
