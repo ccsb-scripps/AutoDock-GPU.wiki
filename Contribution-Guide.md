@@ -1,6 +1,6 @@
 # AutoDock-GPU Contribution Guide
 
-Under construction.
+(Under construction).
 
 ## Coding Style
 
