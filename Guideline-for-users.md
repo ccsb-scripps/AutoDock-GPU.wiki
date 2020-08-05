@@ -6,7 +6,7 @@ The following configuration has worked smoothly. Other environments or configura
 
 | Operating system: Linux                  | CPU                          |GPU                                  |
 |:----------------------------------------:|:----------------------------:|:-----------------------------------:|
-|CentOS 6.7 & 6.8 / Ubuntu 14.04 & 16.04   | Intel SDK for OpenCL 2017    |    AMD APP SDK v3.0 / CUDA 10.0     |
+|CentOS 6.7 & 6.8 / Ubuntu 14.04 & 16.04   | Intel SDK for OpenCL 2017    |    AMD APP SDK v3.0 / CUDA 8,9,10   |
 
 
 
