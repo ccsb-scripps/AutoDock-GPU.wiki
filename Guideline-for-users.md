@@ -43,7 +43,7 @@ If they are defined, they can be used to set the required include and library pa
 
 ```zsh
 % echo $CUDAROOT
-/usr/local/cuda-8.0
+/usr/local/cuda-10.0
 
 % export GPU_INCLUDE_PATH=$CUDAROOT/include
 % export GPU_LIBRARY_PATH=$CUDAROOT/lib64
