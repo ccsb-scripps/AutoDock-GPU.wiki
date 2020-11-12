@@ -4,19 +4,21 @@
 
 # Using AutoDock-GPU
 
-- _**Comparison of affinity ranking using AutoDock-GPU and MM-GBSA scores for BACE-1 inhibitors in the D3R Grand Challenge 4**_. Léa El Khoury, Diogo Santos-Martins, Sukanya Sasmal, Jérôme Eberhardt, Giulia Bianco, Francesca Alessandra Ambrosio, Leonardo Solis-Vasquez, Andreas Koch, Stefano Forli, David L. Mobley. [[Journal of Computer-Aided Molecular Design, 2019]](https://link.springer.com/article/10.1007%2Fs10822-019-00240-w), [[ChemRxiv (preprint), 2019]](https://chemrxiv.org/articles/Comparison_of_Ligand_Affinity_Ranking_Using_AutoDock-GPU_and_MM-GBSA_Scores_in_the_D3R_Grand_Challenge_4/8309690)
+- _**Comparison of affinity ranking using AutoDock-GPU and MM-GBSA scores for BACE-1 inhibitors in the D3R Grand Challenge 4**_. Léa El Khoury, Diogo Santos-Martins, Sukanya Sasmal, Jérôme Eberhardt, Giulia Bianco, Francesca Alessandra Ambrosio, Leonardo Solis-Vasquez, Andreas Koch, Stefano Forli, David L. Mobley. [[Journal of Computer-Aided Molecular Design (JCAMD), 2019]](https://link.springer.com/article/10.1007%2Fs10822-019-00240-w), [[ChemRxiv (preprint), 2019]](https://chemrxiv.org/articles/Comparison_of_Ligand_Affinity_Ranking_Using_AutoDock-GPU_and_MM-GBSA_Scores_in_the_D3R_Grand_Challenge_4/8309690)
 
-- _**D3R Grand Challenge 4: prospective pose prediction of BACE1 ligands with AutoDock-GPU**_. Diogo Santos-Martins, Jerome Eberhardt, Giulia Bianco, Leonardo Solis-Vasquez, Francesca Alessandra Ambrosio, Andreas Koch, Stefano Forli. [[Journal of Computer-Aided Molecular Design, 2019]](https://link.springer.com/article/10.1007%2Fs10822-019-00241-9)
+- _**D3R Grand Challenge 4: prospective pose prediction of BACE1 ligands with AutoDock-GPU**_. Diogo Santos-Martins, Jerome Eberhardt, Giulia Bianco, Leonardo Solis-Vasquez, Francesca Alessandra Ambrosio, Andreas Koch, Stefano Forli. [[Journal of Computer-Aided Molecular Design (JCAMD), 2019]](https://link.springer.com/article/10.1007%2Fs10822-019-00241-9)
 
-- _**GPU-Accelerated Drug Discovery with Docking on the Summit Supercomputer: Porting, Optimization, and Application to COVID-19 Research**_. Scott LeGrand, Aaron Scheinberg, Andreas F. Tillack, Mathialakan Thavappiragasam, Josh V. Vermaas, Rupesh Agarwal, Jeff Larkin, Duncan Poole, Diogo Santos-Martins, Leonardo Solis-Vasquez, Andreas Koch, Stefano Forli, Oscar Hernandez, Jeremy C. Smith, Ada Sedova. [[11th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics, 2020]](https://dl.acm.org/doi/10.1145/3388440.3412472)
+- _**GPU-Accelerated Drug Discovery with Docking on the Summit Supercomputer: Porting, Optimization, and Application to COVID-19 Research**_. Scott LeGrand, Aaron Scheinberg, Andreas F. Tillack, Mathialakan Thavappiragasam, Josh V. Vermaas, Rupesh Agarwal, Jeff Larkin, Duncan Poole, Diogo Santos-Martins, Leonardo Solis-Vasquez, Andreas Koch, Stefano Forli, Oscar Hernandez, Jeremy C. Smith, Ada Sedova. [[11th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics (BCB), 2020]](https://dl.acm.org/doi/10.1145/3388440.3412472)
 
 # Performance, computational energy, and other aspects
 
 - _**Accelerating Molecular Docking by Parallelized Heterogeneous Computing - A Case Study of Performance, Quality of Results, and Energy-Efficiency using CPUs, GPUs, and FPGAs**_. Leonardo Solis-Vasquez. PhD thesis. [[TUprints, 2019]](https://tuprints.ulb.tu-darmstadt.de/9288/)
 
-- _**Evaluating the Energy Efficiency of OpenCL-accelerated AutoDock Molecular Docking**_. Leonardo Solis-Vasquez, Diogo Santos-Martins, Andreas Koch, Stefano Forli. [[28th Euromicro International Conference on Parallel, Distributed and Network-Based Processing, 2020]](https://ieeexplore.ieee.org/document/9092332)
+- _**Evaluating the Energy Efficiency of OpenCL-accelerated AutoDock Molecular Docking**_. Leonardo Solis-Vasquez, Diogo Santos-Martins, Andreas Koch, Stefano Forli. [[28th Euromicro International Conference on Parallel, Distributed and Network-Based Processing (PDP), 2020]](https://ieeexplore.ieee.org/document/9092332)
 
 # Pre AutoDock-GPU
+
+- _**A Performance and Energy Evaluation of OpenCL-accelerated Molecular Docking**_. Leonardo Solis-Vasquez, Andreas Koch. [[5th International Workshop on OpenCL (IWOCL), 2017]](https://dl.acm.org/doi/10.1145/3078155.3078167)
 
 # Further reading
 Go to [Wiki home](https://github.com/ccsb-scripps/AutoDock-GPU/wiki).
