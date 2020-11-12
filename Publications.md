@@ -18,6 +18,8 @@
 
 # Pre AutoDock-GPU
 
+- _**A Case Study in Using OpenCL on FPGAs: Creating an Open-Source Accelerator of the AutoDock Molecular Docking Software**_. Leonardo Solis-Vasquez, Andreas Koch. [[5th  International Workshop on FPGAs for Software Programmers (FSP), 2018]](https://ieeexplore.ieee.org/document/8470463)
+
 - _**A Performance and Energy Evaluation of OpenCL-accelerated Molecular Docking**_. Leonardo Solis-Vasquez, Andreas Koch. [[5th International Workshop on OpenCL (IWOCL), 2017]](https://dl.acm.org/doi/10.1145/3078155.3078167)
 
 # Further reading
