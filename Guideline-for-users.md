@@ -61,7 +61,7 @@ make DEVICE=<TYPE>
 |:----------:|:----------------------:|:--------------------------------:|
 | `<TYPE>`   | Accelerator chosen     | `CPU`, `GPU`                     |
 
-After successful compilation, the host binary **ocladock_&lt;type&gt;_&lt;N&gt;wi** is placed under [bin](./bin).
+After successful compilation, the host binary **autodock_&lt;type&gt;_&lt;N&gt;wi** is placed under [bin](./bin).
 
 | Binary-name portion | Description            | Values                         |
 |:-------------------:|:----------------------:|:------------------------------:|
@@ -71,7 +71,7 @@ After successful compilation, the host binary **ocladock_&lt;type&gt;_&lt;N&gt;w
 
 ## Basic
 ```zsh
-./bin/ocladock_<type>_<N>wi \
+./bin/autodock_<type>_<N>wi \
 -ffile <protein>.maps.fld \
 -lfile <ligand>.pdbqt
 ```
@@ -85,7 +85,7 @@ After successful compilation, the host binary **ocladock_&lt;type&gt;_&lt;N&gt;w
 Input:
 
 ```zsh
-./bin/ocladock_gpu_64wi \
+./bin/autodock_gpu_64wi \
 -ffile ./input/1stp/derived/1stp_protein.maps.fld \
 -lfile ./input/1stp/derived/1stp_ligand.pdbqt
 ```
@@ -93,7 +93,7 @@ Input:
 Output:
 
 ```zsh
-OCLADock version: sd-tsri-147-ga5587b1026e44a39bb7614ce057959970aef3483
+AutoDock-GPU version: sd-tsri-147-ga5587b1026e44a39bb7614ce057959970aef3483
 
 Kernel source used for development:      ./device/calcenergy.cl                  
 Kernel string used for building:         ./host/inc/stringify.h                  
