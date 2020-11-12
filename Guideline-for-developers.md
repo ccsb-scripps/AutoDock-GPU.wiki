@@ -29,7 +29,7 @@
 
 | File                     | Description                                                                             |
 |--------------------------|-----------------------------------------------------------------------------------------|
-| `ocladock_<type>_<N>wi`  | Binary file for `<type>` (cpu, gpu) device with `<N>` (16, 32, 64, 128, 256) work items |
+| `autodock_<type>_<N>wi`  | Binary file for `<type>` (cpu, gpu) device with `<N>` (16, 32, 64, 128, 256) work items |
 
 **[common](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/common)**: common header files for host and device.
 
@@ -105,7 +105,7 @@ make DEVICE=<TYPE>
 |:----------:|:----------------------:|:--------------------------------:|
 | `<TYPE>`   | Accelerator chosen     | `CPU`, `GPU`                     |
 
-After successful compilation, the host binary **ocladock_&lt;type&gt;_&lt;N&gt;wi** is placed under [bin](./bin).
+After successful compilation, the host binary **autodock_&lt;type&gt;_&lt;N&gt;wi** is placed under [bin](./bin).
 
 | Binary-name portion | Description            | Values                         |
 |:-------------------:|:----------------------:|:------------------------------:|
