@@ -1,1 +1,1 @@
-AutoDock-GPU: AutoDock for GPUs using OpenCL.
+AutoDock for GPUs and other accelerators.
