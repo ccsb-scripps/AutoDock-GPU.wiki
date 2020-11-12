@@ -8,6 +8,8 @@
 
 - _**D3R Grand Challenge 4: prospective pose prediction of BACE1 ligands with AutoDock-GPU**_. Diogo Santos-Martins, Jerome Eberhardt, Giulia Bianco, Leonardo Solis-Vasquez, Francesca Alessandra Ambrosio, Andreas Koch, Stefano Forli. [[Journal of Computer-Aided Molecular Design, 2019]](https://link.springer.com/article/10.1007%2Fs10822-019-00241-9)
 
+- _**GPU-Accelerated Drug Discovery with Docking on the Summit Supercomputer: Porting, Optimization, and Application to COVID-19 Research**_. Scott LeGrand, Aaron Scheinberg, Andreas F. Tillack, Mathialakan Thavappiragasam, Josh V. Vermaas, Rupesh Agarwal, Jeff Larkin, Duncan Poole, Diogo Santos-Martins, Leonardo Solis-Vasquez, Andreas Koch, Stefano Forli, Oscar Hernandez, Jeremy C. Smith, Ada Sedova. [[11th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics, 2020]](https://dl.acm.org/doi/10.1145/3388440.3412472)
+
 # Performance and energy-efficiency aspects
 
 - _**Accelerating Molecular Docking by Parallelized Heterogeneous Computing - A Case Study of Performance, Quality of Results, and Energy-Efficiency using CPUs, GPUs, and FPGAs**_. Leonardo Solis-Vasquez. PhD thesis. [[TUprints, 2019]](https://tuprints.ulb.tu-darmstadt.de/9288/)
