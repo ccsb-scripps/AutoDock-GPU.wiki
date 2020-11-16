@@ -3,42 +3,31 @@
 ```zsh
 % tree  -L 1
 .
-├── add_preamble_license.sh
 ├── bin
 ├── common
 ├── device
-├── doc
 ├── examples
 ├── host
 ├── input
-├── LICENSE
-├── logo.png
+├── wrapcl
 ├── Makefile
-├── preamble_license
-├── prebuilt
-├── README.md
-├── remove_preamble_license.sh
-├── stringify_ocl_krnls.sh
-├── win
-└── wrapcl
-
-10 directories, 8 files
+├── ...
 ```
 
-**[bin](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/bin)**: Linux binary files are placed here once compiled.
+**[bin/](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/bin)**: Linux binary files are placed here once compiled.
 
 | File                     | Description                                                                             |
 |--------------------------|-----------------------------------------------------------------------------------------|
 | `autodock_<type>_<N>wi`  | Binary file for `<type>` (cpu, gpu) device with `<N>` (16, 32, 64, 128, 256) work items |
 
-**[common](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/common)**: common header files for host and device.
+**[common/](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/common)**: common header files for host and device.
 
 | File                | Description                                                                       |
 |---------------------|-----------------------------------------------------------------------------------|
 | calcenergy_basic.h  | Basic defines and macros for energy calculation      |
 | defines.h           | Basic defines for energy calculation and kernels optimization |
 
-**[device](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/device)**: source files containing kernels.
+**[device/](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/device)**: source files containing kernels.
 
 | File                 | Description                                                                   |
 |----------------------|-------------------------------------------------------------------------------|
@@ -54,9 +43,9 @@
 | kernel_fire.cl       | `gradient_minFire`: performs the Steepest-Descent local search                |                                           
 | kernel_ad.cl         | `gradient_minAD`: performs the ADADELTA local search                          |  
 
-**[examples/output](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/examples/output)**: examples of docking log files.
+**[examples/output/](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/examples/output)**: examples of docking log files.
 
-**[host](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/host)**: host source files.
+**[host/](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/host)**: host source files.
 
 | File                 | Description                                                                   |
 |----------------------|-------------------------------------------------------------------------------|
@@ -69,7 +58,7 @@
 | processligand{.h}{.cpp} | Functions for performing operations in the ligand                          |
 | processresult{.h}{.cpp} | Functions for processing docking results                                   |
 
-**[input](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/input)**: chemical compounds taken from [PDB](http://www.rcsb.org/pdb/home/home.do).
+**[input/](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/input)**: chemical compounds taken from [PDB](http://www.rcsb.org/pdb/home/home.do).
 
 | Ligan-receptor complex | Description                                                                   |
 |------------------------|-------------------------------------------------------------------------------|
@@ -78,7 +67,7 @@
 
 For both complexes, the containing folder has a similar structure. 
      
-**[wrapcl](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/wrapcl)**: custom wrapper functions for OpenCL API calls (compliant to OpenCL 1.2).
+**[wrapcl/](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/wrapcl)**: custom wrapper functions for OpenCL API calls (compliant to OpenCL 1.2).
 
 | File                 | Description                                                                   |
 |----------------------|-------------------------------------------------------------------------------|
