@@ -56,7 +56,7 @@ Ideas are always welcome!
 
 If you have ideas or feature request, please add an entry under [issues](https://github.com/ccsb-scripps/AutoDock-GPU/issues).
 
-If you want to contribute, please [read the contributor's guidelines](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Contribution) and then [create a pull request](https://help.github.com/en/articles/creating-a-pull-request).
+If you want to contribute, please [read the contributor's guidelines](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Contributors) and then [create a pull request](https://help.github.com/en/articles/creating-a-pull-request).
 
 ## _I need help for using AutoDock-GPU_
 
