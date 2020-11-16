@@ -14,6 +14,8 @@
 ├── ...
 ```
 
+## Folders and files description
+
 **[bin/](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/bin)**: Linux binary files are placed here once compiled.
 
 | File                     | Description                                                                             |
