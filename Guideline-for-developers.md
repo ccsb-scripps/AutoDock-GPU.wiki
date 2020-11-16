@@ -49,14 +49,14 @@
 
 | File                 | Description                                                                   |
 |----------------------|-------------------------------------------------------------------------------|
-| calcenergy{.h}{.cpp}    | Auxiliary functions for parallel energy-calculation                        |
-| getparameters{.h}{.cpp} | Functions for processing program input arguments                           |
-| miscellaneous{.h}{.cpp} | General-purpose functions                                                  |
+| calcenergy[.h][.cpp]    | Auxiliary functions for parallel energy-calculation                        |
+| getparameters[.h][.cpp] | Functions for processing program input arguments                           |
+| miscellaneous[.h][.cpp] | General-purpose functions                                                  |
 | main.cpp                | Main source file                                                           |
-| performdocking{.h}{.cpp}| Entry point for OpenCL-platform setup and kernels execution                |
-| processgrid{.h}{.cpp}   | Functions for processing and converting the energy grids                   |
-| processligand{.h}{.cpp} | Functions for performing operations in the ligand                          |
-| processresult{.h}{.cpp} | Functions for processing docking results                                   |
+| performdocking[.h][.cpp]| Entry point for OpenCL-platform setup and kernels execution                |
+| processgrid[.h][.cpp]   | Functions for processing and converting the energy grids                   |
+| processligand[.h][.cpp] | Functions for performing operations in the ligand                          |
+| processresult[.h][.cpp] | Functions for processing docking results                                   |
 
 **[input/](https://github.com/ccsb-scripps/AutoDock-GPU/tree/master/input)**: chemical compounds taken from [PDB](http://www.rcsb.org/pdb/home/home.do).
 
@@ -71,17 +71,17 @@ For both complexes, the containing folder has a similar structure.
 
 | File                 | Description                                                                   |
 |----------------------|-------------------------------------------------------------------------------|
-| BufferObjects{.h}{.cpp} | Functions for allocating, mapping, copying, and querying info of buffers |
-| CommandQueues{.h}{.cpp} | Functions for creating and querying info of command queues     |
+| BufferObjects[.h][.cpp] | Functions for allocating, mapping, copying, and querying info of buffers |
+| CommandQueues[.h][.cpp] | Functions for creating and querying info of command queues     |
 | commonMacros.h          | Header with defines to enable features and display of info of OpenCL elements (platform, devices, etc)     |
-| Contexts{.h}{.cpp}      | Functions for creating and querying info of contexts    |
-| Devices{.h}{.cpp}       | Functions for detecting available devices and querying their attributes     |
-| ImportBinary{.h}{.cpp}  | Functions for loading kernel code and transforming (offline) it into device programs     |
-| ImportSource{.h}{.cpp}  | Functions for loading kernel code and transforming (online) it into device programs    |
-| Kernels{.h}{.cpp}       | Functions for setting kernel arguments, dispatching kernels, and querying kernel attributes     |
-| listAttributes{.h}{.cpp}| Definitions of OpenCL attributes    |
-| Platforms{.h}{.cpp}     | Functions for detecting installed platforms and querying their attributes      |
-| Programs{.h}{.cpp}      | Functions for querying program's info     |
+| Contexts[.h][.cpp]      | Functions for creating and querying info of contexts    |
+| Devices[.h][.cpp]       | Functions for detecting available devices and querying their attributes     |
+| ImportBinary[.h][.cpp]  | Functions for loading kernel code and transforming (offline) it into device programs     |
+| ImportSource[.h][.cpp]  | Functions for loading kernel code and transforming (online) it into device programs    |
+| Kernels[.h][.cpp]       | Functions for setting kernel arguments, dispatching kernels, and querying kernel attributes     |
+| listAttributes[.h][.cpp]| Definitions of OpenCL attributes    |
+| Platforms[.h][.cpp]     | Functions for detecting installed platforms and querying their attributes      |
+| Programs[.h][.cpp]      | Functions for querying program's info     |
 
 # Compilation
 
