@@ -47,7 +47,6 @@ A full list of publications is available [here](https://github.com/ccsb-scripps/
 If you encounter any issues or have any questions, please use any of the following:
 
 * The GitHub issues page: https://github.com/ccsb-scripps/AutoDock-GPU/issues
-* The AutoDock4 mailing list: http://autodock.scripps.edu/mailing_list
 
 You can also contact the main developers via email:
 
