@@ -23,9 +23,7 @@ For details, read [the article](https://github.com/ccsb-scripps/AutoDock-GPU/wik
 
 ## _Can I run AutoDock-GPU on a multi-core CPU machine?_
 
-Definitely! 
-
-One of the main program's feature is the functionality portability thanks to its OpenCL-based implementation.
+Definitely! One of the main program's feature is the functionality portability thanks to its OpenCL-based implementation.
 
 ## _Can I target other accelerator devices besides GPUs & CPUs?_
 
@@ -34,7 +32,7 @@ While this should be possible, one should also bear in mind that **performance p
 Devices with a significantly different underlying architecture might not benefit 
 from a typical data-parallelization approach. 
 
-An example is [ocladock-fpga](https://git.esa.informatik.tu-darmstadt.de/docking/ocladock-fpga) that uses task parallelization for Intel FPGAs.
+An example is [OCLADock-FPGA](https://git.esa.informatik.tu-darmstadt.de/docking/ocladock-fpga) that uses task parallelization for Intel FPGAs. The corresponding publication is available [here](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Publications#porting-to-other-accelerators).
 
 ## _Can I run AutoDock-GPU on Windows machine?_
 
