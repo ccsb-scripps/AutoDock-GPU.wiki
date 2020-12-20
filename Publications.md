@@ -16,9 +16,11 @@
 
 - _**Accelerating Molecular Docking by Parallelized Heterogeneous Computing - A Case Study of Performance, Quality of Results, and Energy-Efficiency using CPUs, GPUs, and FPGAs**_. Leonardo Solis-Vasquez. PhD thesis. [[TUprints, 2019]](https://tuprints.ulb.tu-darmstadt.de/9288/)
 
-# Predecessor of AutoDock-GPU
+# Porting to other accelerators
 
 - _**A Case Study in Using OpenCL on FPGAs: Creating an Open-Source Accelerator of the AutoDock Molecular Docking Software**_. Leonardo Solis-Vasquez, Andreas Koch. [[5th  International Workshop on FPGAs for Software Programmers (FSP), 2018]](https://ieeexplore.ieee.org/document/8470463)
+
+# Predecessor of AutoDock-GPU
 
 - _**A Performance and Energy Evaluation of OpenCL-accelerated Molecular Docking**_. Leonardo Solis-Vasquez, Andreas Koch. [[5th International Workshop on OpenCL (IWOCL), 2017]](https://dl.acm.org/doi/10.1145/3078155.3078167)
 
