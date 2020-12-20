@@ -12,6 +12,8 @@
 
 # Performance, computational energy, and other aspects
 
+- _**Parallelizing Irregular Computations for Molecular Docking**_. Leonardo Solis-Vasquez, Diogo Santos-Martins, Andreas F. Tillack, Andreas Koch, Jerome Eberhardt, Stefano Forli. [[**IN PRESS**]]()
+
 - _**Evaluating the Energy Efficiency of OpenCL-accelerated AutoDock Molecular Docking**_. Leonardo Solis-Vasquez, Diogo Santos-Martins, Andreas Koch, Stefano Forli. [[28th Euromicro International Conference on Parallel, Distributed and Network-Based Processing (PDP), 2020]](https://ieeexplore.ieee.org/document/9092332)
 
 - _**Accelerating Molecular Docking by Parallelized Heterogeneous Computing - A Case Study of Performance, Quality of Results, and Energy-Efficiency using CPUs, GPUs, and FPGAs**_. Leonardo Solis-Vasquez. PhD thesis. [[TUprints, 2019]](https://tuprints.ulb.tu-darmstadt.de/9288/)
