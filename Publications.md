@@ -1,6 +1,6 @@
 # Core AutoDock-GPU
 
-* _**Accelerating AutoDock4 with GPUs and Gradient-Based Local Search**_. Diogo Santos-Martins, Leonardo Solis-Vasquez, Andreas Koch, Stefano Forli. [[Journal of Chemical Theory and Computation (JCTC), 2021]](https://pubs.acs.org/doi/10.1021/acs.jctc.0c01006), [[ChemRxiv (preprint), 2019]](10.26434/chemrxiv.9702389.v1)
+* _**Accelerating AutoDock4 with GPUs and Gradient-Based Local Search**_. Diogo Santos-Martins, Leonardo Solis-Vasquez,  Andreas F Tillack, Michel F Sanner, Andreas Koch, Stefano Forli. [[Journal of Chemical Theory and Computation (JCTC), 2021]](https://pubs.acs.org/doi/10.1021/acs.jctc.0c01006), [[ChemRxiv (preprint), 2019]](10.26434/chemrxiv.9702389.v1)
 
 # Using AutoDock-GPU
 
