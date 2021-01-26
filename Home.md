@@ -25,20 +25,21 @@ AutoDock-GPU is released under the [GNU GPL v2](https://github.com/ccsb-scripps/
 
 # Citation
 
-A paper describing the OpenCL implementation and evaluation of AutoDock-GPU was uploaded as a _preprint_ in `ChemRxiv`. 
+A paper describing the OpenCL implementation and evaluation of AutoDock-GPU is available on the _Journal of Chemical Theory and Computation_ 
 
 If you find AutoDock-GPU useful for your work, please cite it as:
 
 ```bibtex
-@article{AutoDock-GPU,
- author = "Santos-Martins, Diogo and Solis-Vasquez, Leonardo and Koch, Andreas and Forli, Stefano",
- title  = "{Accelerating AutoDock4 with GPUs and Gradient-Based Local Search}",
- year   = "2019",
- month  = "8",
- url    = "https://chemrxiv.org/articles/Accelerating_AutoDock4_with_GPUs_and_Gradient-Based_Local_Search/9702389",
- doi    = "10.26434/chemrxiv.9702389.v1"
+@article{autodockgpu,
+  title={Accelerating autodock4 with gpus and gradient-based local search},
+  author={Santos-Martins, Diogo and Solis-Vasquez, Leonardo and Tillack, Andreas F and Sanner, Michel F and Koch, Andreas and Forli, Stefano},
+  journal={Journal of Chemical Theory and Computation},
+  year={2019},
+  publisher={ACS Publications}
 }
 ```
+
+The [preprint preceeding this publication is available on ChrmRxiv](https://chemrxiv.org/articles/preprint/Accelerating_AutoDock4_with_GPUs_and_Gradient-Based_Local_Search/9702389/1) using an earlier version (v1.1) of AutoDock-GPU.
 
 A full list of publications is available [here](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Publications).
 
