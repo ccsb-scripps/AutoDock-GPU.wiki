@@ -31,11 +31,15 @@ If you find AutoDock-GPU useful for your work, please cite it as:
 
 ```bibtex
 @article{autodockgpu,
-  title={Accelerating autodock4 with gpus and gradient-based local search},
-  author={Santos-Martins, Diogo and Solis-Vasquez, Leonardo and Tillack, Andreas F and Sanner, Michel F and Koch, Andreas and Forli, Stefano},
-  journal={Journal of Chemical Theory and Computation},
-  year={2019},
-  publisher={ACS Publications}
+  title = {Accelerating AutoDock4 with GPUs and Gradient-Based Local Search},
+  author = {Santos-Martins, Diogo and Solis-Vasquez, Leonardo and Tillack, Andreas F and Sanner, Michel F and Koch, Andreas and Forli, Stefano},
+  journal = {Journal of Chemical Theory and Computation},
+  volume = {17},
+  number = {2},
+  pages = {1060-1073},
+  year = {2021},
+  doi = {10.1021/acs.jctc.0c01006},
+  publisher = {ACS Publications}
 }
 ```
 
