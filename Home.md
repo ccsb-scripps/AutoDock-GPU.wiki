@@ -39,7 +39,7 @@ If you find AutoDock-GPU useful for your work, please cite it as:
 }
 ```
 
-The [preprint preceeding this publication is available on ChrmRxiv](https://chemrxiv.org/articles/preprint/Accelerating_AutoDock4_with_GPUs_and_Gradient-Based_Local_Search/9702389/1) using an earlier version (v1.1) of AutoDock-GPU.
+The [preprint preceeding this publication is available on ChemRxiv](https://chemrxiv.org/articles/preprint/Accelerating_AutoDock4_with_GPUs_and_Gradient-Based_Local_Search/9702389/1) using an earlier version (v1.1) of AutoDock-GPU.
 
 A full list of publications is available [here](https://github.com/ccsb-scripps/AutoDock-GPU/wiki/Publications).
 
