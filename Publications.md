@@ -12,7 +12,7 @@
 
 # Performance, computational energy, and other aspects
 
-- _**Parallelizing Irregular Computations for Molecular Docking**_. Leonardo Solis-Vasquez, Diogo Santos-Martins, Andreas F. Tillack, Andreas Koch, Jerome Eberhardt, Stefano Forli. [[**IN PRESS**]]()
+- _**Parallelizing Irregular Computations for Molecular Docking**_. Leonardo Solis-Vasquez, Diogo Santos-Martins, Andreas F. Tillack, Andreas Koch, Jerome Eberhardt, Stefano Forli. [[10th Workshop on Irregular Applications: Architectures and Algorithms (IA3), 2020]](https://ieeexplore.ieee.org/document/9407259)
 
 - _**Evaluating the Energy Efficiency of OpenCL-accelerated AutoDock Molecular Docking**_. Leonardo Solis-Vasquez, Diogo Santos-Martins, Andreas Koch, Stefano Forli. [[28th Euromicro International Conference on Parallel, Distributed and Network-Based Processing (PDP), 2020]](https://ieeexplore.ieee.org/document/9092332)
 
