@@ -1,4 +1,17 @@
-# Setup
+# Minimal compilation instructions
+
+### 1. Find CUDA (and install it if needed)
+
+The path to CUDA libraries varies widely across systems. For example, as of November 2021, installing CUDA with aptitude on Ubuntu 20.04 places "cuda.h" in `/usr/include` and "libcuda.so" in `/usr/lib/x86_64-linux-gnu`. If these paths are where CUDA is installed on your system, setting the following environment variables will tell the compiler where to find them.
+```
+export GPU_INCLUDE_PATH=/usr/include
+export GPU_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu
+```
+
+To download CUDA visit https://developer.nvidia.com/cuda-toolkit or use aptitude:
+```sudo apt install nvidia-cuda-toolkit```
+
+# General setup instructions
 
 First of all, make sure that OpenCL drivers have been installed for the target accelerator platform in your system.
 
