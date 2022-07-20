@@ -1,5 +1,7 @@
 # Anchored docking with AutoDock-GPU and Meeko
 
+Please keep in mind this tutorial requires a lot of manual intervention, and hasn't been tested extensively.
+
 This tutorial describes docking while anchoring specific ligand atoms to
 target coordinates in space. The ligand atoms can be specified using SMARTS patterns
 as described in step 2. The defined ligand atoms will be penalized by large energies
