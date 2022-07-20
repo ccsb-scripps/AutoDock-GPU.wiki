@@ -6,5 +6,7 @@
 ** [[Troubleshooting | Troubleshooting]]
 ** [[Datasets | Datasets]]
 ** [[Contributors | Contributors]]
+* Tutorials
+** [[Anchored docking | Anchored-docking]]
 * [[Publications | Publications]]
 * [[FAQ | FAQ]]
