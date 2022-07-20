@@ -85,3 +85,42 @@ adgpu-v1.5.3_linux_ocl_128wi -L ligand.pdbqt -M rec.maps.fld -T OX=OA
 ## 10. Convert output DLG into SDF
 ```sh
 mk_copy_coords.py ligand.dlg -o ligand_docked.sdf
+```
+
+## parameters.json
+```json
+{
+    "ATOM_PARAMS": {
+        "ad4": [
+            {"smarts": "[#1]",                  "atype": "H", "comment": "invisible"},
+            {"smarts": "[#1][#7,#8,#9,#15,#16]","atype": "HD"},
+            {"smarts": "[#5]",              "atype": "B"},
+            {"smarts": "[C]",               "atype": "C"},
+            {"smarts": "[c]",               "atype": "A"},
+            {"smarts": "[#7]",              "atype": "NA"},
+            {"smarts": "[#8]",              "atype": "OA"},
+            {"smarts": "[#9]",              "atype": "F"},
+            {"smarts": "[#12]",             "atype": "Mg"},
+            {"smarts": "[#14]",             "atype": "Si"},
+            {"smarts": "[#15]",             "atype": "P"},
+            {"smarts": "[#16]",             "atype": "S"},
+            {"smarts": "[#17]",             "atype": "Cl"},
+            {"smarts": "[#20]",             "atype": "Ca"},
+            {"smarts": "[#25]",             "atype": "Mn"},
+            {"smarts": "[#26]",             "atype": "Fe"},
+            {"smarts": "[#30]",             "atype": "Zn"},
+            {"smarts": "[#35]",             "atype": "Br"},
+            {"smarts": "[#53]",             "atype": "I"},
+            {"smarts": "[#7X3v3][a]",       "atype": "N",  "comment": "pyrrole, aniline"},
+            {"smarts": "[#7X3v3][#6X3v4]",  "atype": "N",  "comment": "amide"},
+            {"smarts": "[#7+1]",            "atype": "N",  "comment": "ammonium, pyridinium"},
+            {"smarts": "[SX2]",             "atype": "SA", "comment": "sulfur acceptor"},
+
+            {"smarts": "[#1][O]ccC=O", "IDX": [2], "atype": "OX", "comment": "types 2nd atom in the smarts (oxygen)"}
+        ]
+    }
+}
+```
+[scripts.zip](https://github.com/ccsb-scripps/AutoDock-GPU/files/9154381/scripts.zip)
+
+[ligand.sdf.zip](https://github.com/ccsb-scripps/AutoDock-GPU/files/9154391/ligand.sdf.zip)
