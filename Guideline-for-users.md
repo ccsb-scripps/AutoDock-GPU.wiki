@@ -1,32 +1,90 @@
 # Minimal compilation instructions
 
-## Find CUDA or OpenCL (and install them if needed)
 
-To download the CUDA toolkit (which also includes OpenCL) and get installation instructions please visit https://developer.nvidia.com/cuda-toolkit.
 
-The path to CUDA libraries varies widely across systems. The default for the Cuda toolkit installer package places the most recent toolkit into `/usr/local/cuda`. In this case, the following environment variables to compile AutoDock-GPU need to be set to:
+### Preparation
+
+Before compiling the code, the libraries specific for each GPU/architecture need to be installed, depending on the available hardware. Note that for NVIDIA or AMD GPUs, system drivers for the need to be already installed.
+
+#### NVIDIA (Cuda)
+  
+On Debian/Ubuntu distributions it is possible to install libraries and dependencies can be installed using `apt`:
+
 ```
-export GPU_INCLUDE_PATH=/usr/local/cuda/include
-export GPU_LIBRARY_PATH=/usr/local/cuda/lib64
+    sudo apt install nvidia-opencl-dev  nvidia-opencl-icd nvidia-cuda-dev
+    export GPU_INCLUDE_PATH=/usr/include
+    export GPU_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu
 ```
-This is not always (or, arguably, not even usually) the case. The installation folder can be set at installation time and different vendors prefer different default locations for various reasons. On compute clusters, a good way to find where Cuda is installed is to use the module system for information (i.e. `module show cuda`) or to ask the system administrator. For example, as of November 2021, installing CUDA with aptitude on Ubuntu 20.04 places "cuda.h" in `/usr/include` and "libcuda.so" in `/usr/lib/x86_64-linux-gnu`. If these paths are where CUDA is installed on your system, setting the following environment variables will tell the compiler where to find them.
+For other distributions, drivers and development libraries can be installed either from the official distribution repositories or from the [NVIDIA website](https://developer.nvidia.com/cuda-toolkit), then environment libraries need to be set accordingly. For example, when using the NVIDIA official installer, environment paths should be as following:
+
 ```
-export GPU_INCLUDE_PATH=/usr/include
-export GPU_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu
+    export GPU_INCLUDE_PATH=/usr/local/cuda/include
+    export GPU_LIBRARY_PATH=/usr/local/cuda/lib64
 ```
-Once Cuda is installed on a given system both `make DEVICE=GPU` and `make DEVICE=CUDA` will compile the Cuda version of AutoDock-GPU. To compile the OpenCL version on the same system `make DEVICE=OCLGPU` can be used.
+however their location might vary. To find the path to be specified for the `GPU_INCLUDE_PATH` variable, find where the `cuda.h` file is located, while for the `GPU_LIBRARY_PATH` path, locate the file `libcuda.so`.
 
-To install Intel's OpenCL SDK and get installation instructions, please go to: https://www.intel.com/content/www/us/en/developer/tools/opencl-sdk/choose-download.html
+#### AMD (OpenCL)
 
-AMD includes their GPU OpenCL library into their drivers and only OpenCL headers (i.e. from the Intel SDK above) are needed additionally. On Debian-based systems (such as Ubuntu) `sudo apt-get install opencl-headers` can also be used.
+On Debian/Ubuntu distributions it is possible to install libraries and dependencies using `apt`:
 
-Similar to the Cuda case above, the environment variables `GPU_INCLUDE_PATH` and `GPU_LIBRARY_PATH` have to point to the locations where `CL/CL.h` and `libopencl.so`, respectively, can be found.
+    sudo apt-get install opencl-headers
 
-Finally, although OpenCL support is officially "deprecated" on macOS it still exists as of November 2021 and should work out-of-the box for AutoDock-GPU.
+When using the official repositories, the paths should be:
 
-# General setup instructions
+    export GPU_INCLUDE_PATH=/usr/include
+    export GPU_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu
 
-The current version of AutoDock-GPU compiles two binaries - a CPU-only tool that can be used for contact analysis (adgpu_analysis) and the accelerated docking tool. For accelerated docking, make sure that Cuda and/or OpenCL drivers have been installed for the target accelerator platform in your system.
+If another installation method is used (e.g. [Intel OpenCL SDK](https://www.intel.com/content/www/us/en/developer/overview.html)), environment variables GPU_INCLUDE_PATH and GPU_LIBRARY_PATH have to point to the locations of `CL/CL.h` and `libopencl.so` files, respectively.
+
+#### CPU (OpenCL)
+
+On Debian/Ubuntu distributions it is possible to install libraries and dependencies using `apt`:
+
+    sudo apt-get install opencl-headers
+
+When using the official repositories, the paths should be:
+
+        export CPU_INCLUDE_PATH=/usr/include
+        export CPU_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu
+
+If another installation method is used, environment variables CPU_INCLUDE_PATH and CPU_LIBRARY_PATH have to point to the locations of `CL/CL.h` and `libopencl.so` files, respectively.
+
+### Compilation
+
+Once libraries are installed, the code can be compiled.
+
+- ***NVIDIA (CUDA)***
+
+        make DEVICE=GPU && make DEVICE=CUDA
+
+- ***AMD (OpenCL)***
+
+        make DEVICE=GPU  && make DEVICE=OCLGPU
+
+- ***CPU (multiprocessor)***
+
+        make DEVICE=CPU
+
+When the compilation is completed, the AutoDock-GPU executables will be found in the `bin/` directory. The docking executable is:
+
+    bin/autodock_gpu_128wi   # GPU-accelerated (Nvidia, AMD, Intel)
+    bin/autodock_cpu_1i   # CPU multi-processor
+
+The interaction analysis code is:
+
+    bin/adgpu_analysis    # code that does the MAGIC_ANALYSIS_EXPLAIN_HERE?
+
+### Optional optimization
+
+When compiling, it is possible to adjust the work-group size depending on the GPU and workload, which adjusts the work-group/thread block size:
+
+    make DEVICE=<TYPE> NUMWI=<NWI>
+
+where `DEVICE` can be any of the target architectures (`CPU`, `GPU`, `CUDA`, `OCLGPU`) and `NUMWI` can be `1`, `2`, `4`, `8`, `16`, `32`, `64`, `128` or `256`. With modern GPU cards,`NUMWI=128` (default) or `NUMWI=64` are reasonable options. On MacOS, use `NUMWI=1` when compiling for CPUs.
+
+
+
+( **not sure we want to keep this** )
 
 The following configurations have worked smoothly. Other environments or configurations likely work as well, but are untested.
 
@@ -36,7 +94,14 @@ The following configurations have worked smoothly. Other environments or configu
 |macOS Catalina 10.15.1                    | Apple / Intel                | Apple / Intel Iris, Radeon Vega 64, Radeon VII |
 
 
+
+# OBSOLETE FROM HERE ON
+
+
 ## Before compiling and / or executing
+
+
+( **ANDREAS: not sure if this is needed, I didn't do any of it when running and it worked just fine )
 
 **The corresponding environmental variables must be defined**
 * CPU accelerator : `$(CPU_INCLUDE_PATH)` and `$(CPU_LIBRARY_PATH)`
@@ -47,7 +112,7 @@ The following configurations have worked smoothly. Other environments or configu
 * `$(CPU_INCLUDE_PATH)` / `$(GPU_INCLUDE_PATH)`: paths containing the Cuda or OpenCL header files, i.e., `cuda.h`, `CL/cl.h`, `CL/cl.hpp`, and `opencl.h`.
 * `$(CPU_LIBRARY_PATH)` / `$(GPU_LIBRARY_PATH)`: paths containing the Cuda or OpenCL shared libraries, i.e., `libcudart.so` and `libOpenCL.so`.
 
-The following environment variables are _usually_ set by the corresponding driver installer or module systems: `$INTELOCLSDKROOT`, `$AMDAPPSDKROOT`, and `$CUDAROOT` (or `$CUDAPATH`). 
+The following environment variables are _usually_ set by the corresponding driver installer or module systems: `$INTELOCLSDKROOT`, `$AMDAPPSDKROOT`, and `$CUDAROOT` (or `$CUDAPATH`).
 
 If they are defined, they can be used to set the required include and library paths, e.g.,:
 
@@ -74,28 +139,6 @@ If they are defined, they can be used to set the required include and library pa
 % export GPU_INCLUDE_PATH=$CUDAROOT/include
 % export GPU_LIBRARY_PATH=$CUDAROOT/lib64
 ```
-
-# Compilation
-
-The basic compilation requires to specify the target accelerator with `DEVICE` while `NUMWI` is optional (with a default of 64):
-
-```zsh
-make DEVICE=<TYPE> NUMWI=<NWI>
-```
-
-| Parameters | Description                  | Values                                             |
-|:----------:|:----------------------------:|:--------------------------------------------------:|
-| `<TYPE>`   | Accelerator chosen           | `CPU`, `GPU`, `CUDA`, `OCLGPU`                     |
-| `<NWI>`    | work-group/thread block size | `1`, `2`, `4`, `8`, `16`, `32`, `64`, `128`, `256` |
-
-When `DEVICE=GPU` is chosen, the Makefile will automatically test if it can compile Cuda succesfully and use it. To override, use `DEVICE=CUDA` or `DEVICE=OCLGPU`. The cpu target is only supported using OpenCL. Furthermore, an OpenMP-enabled overlapped pipeline (for setup and processing) can be compiled with `OVERLAP=ON`.
-Hints: The best work-group size depends on the GPU and workload. Try `NUMWI=128` or `NUMWI=64` for modern cards with the example workloads. On macOS, use `NUMWI=1` for CPUs.
-
-After successful compilation, the host binary **autodock_&lt;type&gt;_&lt;N&gt;wi** is placed under [bin](./bin).
-
-| Binary-name portion | Description            | Values                         |
-|:-------------------:|:----------------------:|:------------------------------:|
-| **&lt;type&gt;**    | Accelerator chosen     | `cpu`, `gpu`                   |
 
 # Usage
 
@@ -177,7 +220,7 @@ By default the output log file is written in the current working folder. Example
 |--elecmindist      |   | Min. electrostatic potential distance (w/ dpf: 0.5 Å) | 0.01 (Å)         |
 |--modqp            |   | Use modified QASP from VirtualDrug or AD4 original    | 0 (no, use AD4)  |
 
-Autostop is ON by default since v1.4. The collective distribution of scores among all LGA populations
+Autostop is enabled by default since v1.4. The collective distribution of scores among all LGA populations
 is tested for convergence every `<asfreq>` generations, and docking is stopped if the top-scored poses
 exhibit a small variance. This avoids wasting computation after the best docking solutions have been found.
 The heuristics set the number of evaluations at a generously large number. They are a function
