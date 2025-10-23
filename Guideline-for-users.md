@@ -87,6 +87,9 @@ On both Intel and AMD Macs `make` should be sufficient.
 
 A Visual Studio project file is provided for compilation using OpenCL. Alternatively, we strive to provide binaries for Windows for every major release as well.
 
+
+### Executables
+
 When the compilation is completed, the AutoDock-GPU executables will be found in the `bin/` directory. The docking executable is:
 
 ```
@@ -101,7 +104,15 @@ For example, xml result files can be batch processed into dlg files and interact
     bin/adgpu_analysis    # CPU-only analysis tool
 ```
 
-### Compilation options
+## Execution example
+```zsh
+./bin/autodock_gpu_64wi \
+--ffile ./input/1stp/derived/1stp_protein.maps.fld \
+--lfile ./input/1stp/derived/1stp_ligand.pdbqt
+```
+By default the output log file is written in the current working folder. Examples of output logs can be found under [examples/output](examples/output/).
+
+### Extra compilation options
 
 ***DEVICE*** and ***NUMWI***
 
@@ -126,9 +137,10 @@ A recent feature for certain Nvidia GPUs is the use of tensor cores to speed up 
 By default, `make DEVICE=CUDA` tests which targets the given Cuda installation supports and compiles for them. On head nodes, this might not always be the desired behavior and thus `TARGETS` can be specified directly. For example, `TARGETS=80` would compile only for compute architecture 80 (Ampere GPUs) while `TARGETS="80 86"` compiles for both Ampere (80) and Ada GPUs (86).
 
 
-## More general environment preparation examples
+## HPC and other systems
 
-**The corresponding environmental variables must be defined**
+In order to run on certain systems, especially HPC settings, the following variables need to be defined:
+
 * CPU accelerator : `$(CPU_INCLUDE_PATH)` and `$(CPU_LIBRARY_PATH)`
 * GPU accelerator : `$(GPU_INCLUDE_PATH)` and `$(GPU_LIBRARY_PATH)`
 * Both platforms: `$(LD_LIBRARY_PATH)`
@@ -182,13 +194,6 @@ If they are defined, they can be used to set the required include and library pa
 
 Both options can alternatively be provided in the contents of the files specified with `--filelist (-B)` (see below for format) and `--import_dpf (-I)` (AD4 dpf file format).
 
-## Example
-```zsh
-./bin/autodock_gpu_64wi \
---ffile ./input/1stp/derived/1stp_protein.maps.fld \
---lfile ./input/1stp/derived/1stp_ligand.pdbqt
-```
-By default the output log file is written in the current working folder. Examples of output logs can be found under [examples/output](examples/output/).
 
 ## Supported arguments
 
