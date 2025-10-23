@@ -95,7 +95,7 @@ When the compilation is completed, the AutoDock-GPU executables will be found in
     bin/autodock_cpu_1i   # CPU multi-processor
 ```
 
-A standalone CPU-only analysis tool with the same features the AutoDock-GPU binary is also compiled. This may come in handy for situations with CPU-only data processing nodes (or laptops etc.) where the GPU-docking functionality is not needed.
+A standalone CPU-only analysis tool with the same analysis features as the AutoDock-GPU binary is also compiled. This may come in handy for situations with CPU-only data processing nodes (or laptops etc.) where the GPU-docking functionality is not needed.
 For example, xml result files can be batch processed into dlg files and interactions can be assigned (and for example their cutoffs changed).
 
 ```
