@@ -1,7 +1,5 @@
 # Minimal compilation instructions
 
-
-
 ### Preparation
 
 Before compiling the code, the libraries specific for each GPU/architecture need to be installed, depending on the available hardware. Note that for NVIDIA or AMD GPUs, system drivers for the need to be already installed.
@@ -88,7 +86,7 @@ On both Intel and AMD Macs `make` should be sufficient.
 A Visual Studio project file is provided for compilation using OpenCL. Alternatively, we strive to provide binaries for Windows for every major release as well.
 
 
-### Executables
+# Executables
 
 When the compilation is completed, the AutoDock-GPU executables will be found in the `bin/` directory. The docking executable is:
 
@@ -112,7 +110,7 @@ For example, xml result files can be batch processed into dlg files and interact
 ```
 By default the output log file is written in the current working folder. Examples of output logs can be found under [examples/output](examples/output/).
 
-### Extra compilation options
+# Extra compilation options
 
 ***DEVICE*** and ***NUMWI***
 
