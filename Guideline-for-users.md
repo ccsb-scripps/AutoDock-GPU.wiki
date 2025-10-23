@@ -27,12 +27,16 @@ however their location might vary. To find the path to be specified for the `GPU
 
 On Debian/Ubuntu distributions it is possible to install libraries and dependencies using `apt`:
 
+```
     sudo apt-get install opencl-headers
+```
 
 When using the official repositories, the paths should be:
 
+```
     export GPU_INCLUDE_PATH=/usr/include
     export GPU_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu
+```
 
 If another installation method is used (e.g. [Intel OpenCL SDK](https://www.intel.com/content/www/us/en/developer/overview.html)), environment variables GPU_INCLUDE_PATH and GPU_LIBRARY_PATH have to point to the locations of `CL/CL.h` and `libopencl.so` files, respectively.
 
@@ -40,12 +44,16 @@ If another installation method is used (e.g. [Intel OpenCL SDK](https://www.inte
 
 On Debian/Ubuntu distributions it is possible to install libraries and dependencies using `apt`:
 
+```
     sudo apt-get install opencl-headers
+```
 
 When using the official repositories, the paths should be:
 
-        export CPU_INCLUDE_PATH=/usr/include
-        export CPU_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu
+```
+    export CPU_INCLUDE_PATH=/usr/include
+    export CPU_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu
+```
 
 If another installation method is used, environment variables CPU_INCLUDE_PATH and CPU_LIBRARY_PATH have to point to the locations of `CL/CL.h` and `libopencl.so` files, respectively.
 
@@ -55,53 +63,70 @@ Once libraries are installed, the code can be compiled.
 
 - ***NVIDIA (CUDA)***
 
+```
         make DEVICE=GPU && make DEVICE=CUDA
+```
 
 - ***AMD (OpenCL)***
 
-        make DEVICE=GPU  && make DEVICE=OCLGPU
+```
+        make DEVICE=OCLGPU && make DEVICE=OPENCL
+```
 
-- ***CPU (multiprocessor)***
+- ***CPU (multiprocessor, requires CPU OpenCL installation)***
 
+```
         make DEVICE=CPU
+```
+
+- ***Apple macOS***
+
+On both Intel and AMD Macs `make` should be sufficient.
+
+- ***Windows***
+
+A Visual Studio project file is provided for compilation using OpenCL. Alternatively, we strive to provide binaries for Windows for every major release as well.
 
 When the compilation is completed, the AutoDock-GPU executables will be found in the `bin/` directory. The docking executable is:
 
+```
     bin/autodock_gpu_128wi   # GPU-accelerated (Nvidia, AMD, Intel)
     bin/autodock_cpu_1i   # CPU multi-processor
+```
 
-The interaction analysis code is:
+A standalone CPU-only analysis tool with the same features the AutoDock-GPU binary is also compiled. This may come in handy for situations with CPU-only data processing nodes (or laptops etc.) where the GPU-docking functionality is not needed.
+For example, xml result files can be batch processed into dlg files and interactions can be assigned (and for example their cutoffs changed).
 
-    bin/adgpu_analysis    # code that does the MAGIC_ANALYSIS_EXPLAIN_HERE?
+```
+    bin/adgpu_analysis    # CPU-only analysis tool
+```
 
-### Optional optimization
+### Compilation options
+
+***DEVICE*** and ***NUMWI***
 
 When compiling, it is possible to adjust the work-group size depending on the GPU and workload, which adjusts the work-group/thread block size:
 
+```
     make DEVICE=<TYPE> NUMWI=<NWI>
+```
 
-where `DEVICE` can be any of the target architectures (`CPU`, `GPU`, `CUDA`, `OCLGPU`) and `NUMWI` can be `1`, `2`, `4`, `8`, `16`, `32`, `64`, `128` or `256`. With modern GPU cards,`NUMWI=128` (default) or `NUMWI=64` are reasonable options. On MacOS, use `NUMWI=1` when compiling for CPUs.
+where `DEVICE` can be any of the target architectures (`CPU`, `GPU`, `CUDA`, `OCLGPU`, `OPENCL`) and `NUMWI` can be `1`, `2`, `4`, `8`, `16`, `32`, `64`, `128` or `256`. With modern GPU cards,`NUMWI=128` (default) or `NUMWI=64` are reasonable options. On MacOS, use `NUMWI=1` when compiling for CPUs.
 
+***OVERLAP***
 
+By default we compile with the option `OVERLAP` set to `ON`. This provides a parallelized path for virtual screenings (batch dockings) to overlap ligand reading, setup, docking, and output processing. This option also enables multiple GPUs to be used concurrently for virtual screenings.
 
-( **not sure we want to keep this** )
+***TENSOR*** (Cuda-only)
 
-The following configurations have worked smoothly. Other environments or configurations likely work as well, but are untested.
+A recent feature for certain Nvidia GPUs is the use of tensor cores to speed up certain parts of docking with Cuda when `TENSOR=ON`.
 
-| Operating system                         | CPU                          | GPU                                            |
-|:----------------------------------------:|:----------------------------:|:----------------------------------------------:|
-|CentOS 6.7 & 6.8 / Ubuntu 14.04 & 16.04   | Intel SDK for OpenCL 2017    | AMD APP SDK v3.0 / CUDA 9, 10, and 11          |
-|macOS Catalina 10.15.1                    | Apple / Intel                | Apple / Intel Iris, Radeon Vega 64, Radeon VII |
+***TARGETS*** (Cuda-only)
 
-
-
-# OBSOLETE FROM HERE ON
+By default, `make DEVICE=CUDA` tests which targets the given Cuda installation supports and compiles for them. On head nodes, this might not always be the desired behavior and thus `TARGETS` can be specified directly. For example, `TARGETS=80` would compile only for compute architecture 80 (Ampere GPUs) while `TARGETS="80 86"` compiles for both Ampere (80) and Ada GPUs (86).
 
 
-## Before compiling and / or executing
-
-
-( **ANDREAS: not sure if this is needed, I didn't do any of it when running and it worked just fine )
+## More general environment preparation examples
 
 **The corresponding environmental variables must be defined**
 * CPU accelerator : `$(CPU_INCLUDE_PATH)` and `$(CPU_LIBRARY_PATH)`
@@ -114,7 +139,7 @@ The following configurations have worked smoothly. Other environments or configu
 
 The following environment variables are _usually_ set by the corresponding driver installer or module systems: `$INTELOCLSDKROOT`, `$AMDAPPSDKROOT`, and `$CUDAROOT` (or `$CUDAPATH`).
 
-If they are defined, they can be used to set the required include and library paths, e.g.,:
+If they are defined, they can be used to set the required include and library paths, for example:
 
 ```zsh
 % echo $INTELOCLSDKROOT

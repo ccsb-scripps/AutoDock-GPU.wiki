@@ -36,7 +36,7 @@ An example is [OCLADock-FPGA](https://git.esa.informatik.tu-darmstadt.de/docking
 
 ## _Can I run AutoDock-GPU on Windows machine?_
 
-This shoud be possible right away, although this wasn't tested yet.
+Yes, we strive to provide OpenCL-enabled binaries for each major release and a Visual Studio project file can be found in the main folder.
 
 # Enhancements
 
