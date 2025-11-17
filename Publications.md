@@ -26,6 +26,8 @@
 
 - _**Experiences Migrating CUDA to SYCL: A Molecular Docking Case Study**_. Leonardo Solis-Vasquez, Edward Mascarenhas, Andreas Koch. [[2023 International Workshop on OpenCL (IWOCL), 2023]](https://doi.org/10.1145/3585341.3585372)
 
+- _**Mapping Irregular Computations for Molecular Docking to the SX-Aurora TSUBASA Vector Engine**_. Leonardo Solis-Vasquez, Erich Focht, Andreas Koch. [[11th Workshop on Irregular Applications: Architectures and Algorithms (IA³), 2021]](https://doi.org/10.1109/IA354616.2021.00008)
+
 - _**A Case Study in Using OpenCL on FPGAs: Creating an Open-Source Accelerator of the AutoDock Molecular Docking Software**_. Leonardo Solis-Vasquez, Andreas Koch. [[5th International Workshop on FPGAs for Software Programmers (FSP), 2018]](https://ieeexplore.ieee.org/document/8470463)
 
 # Predecessors of AutoDock-GPU
