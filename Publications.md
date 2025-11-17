@@ -33,7 +33,7 @@
 # Predecessors of AutoDock-GPU
 
 - _**A Performance and Energy Evaluation of OpenCL-accelerated Molecular Docking**_. Leonardo Solis-Vasquez, Andreas Koch. [[5<sup>th</sup> International Workshop on OpenCL (IWOCL), 2017]](https://dl.acm.org/doi/10.1145/3078155.3078167)
-- _**Molecular Docking on FPGA and GPU Platforms**_. I. Pechan and B. Feher. [[21st International Conference on Field Programmable Logic and Applications, 2011]](https://dl.acm.org/doi/10.1109/FPL.2011.93)
+- _**Molecular Docking on FPGA and GPU Platforms**_. I. Pechan and B. Feher. [[21<sup>st</sup> International Conference on Field Programmable Logic and Applications, 2011]](https://dl.acm.org/doi/10.1109/FPL.2011.93)
 
 # Further reading
 Go to [Wiki home](https://github.com/ccsb-scripps/AutoDock-GPU/wiki).
