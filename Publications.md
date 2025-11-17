@@ -22,7 +22,9 @@
 
 # Porting to other accelerators
 
-- _**A Case Study in Using OpenCL on FPGAs: Creating an Open-Source Accelerator of the AutoDock Molecular Docking Software**_. Leonardo Solis-Vasquez, Andreas Koch. [[5th  International Workshop on FPGAs for Software Programmers (FSP), 2018]](https://ieeexplore.ieee.org/document/8470463)
+- _**Architecting Tensor Core-Based Reductions for Irregular Molecular Docking Kernels**_. Leonardo Solis-Vasquez, Andreas F. Tillack, Diogo Santos-Martins, Andreas Koch, Stefano Forli. [[15th Workshop on Irregular Applications: Architectures and Algorithms (IA³), 2025]](https://doi.org/10.1145/3731599.3767437)
+
+- _**A Case Study in Using OpenCL on FPGAs: Creating an Open-Source Accelerator of the AutoDock Molecular Docking Software**_. Leonardo Solis-Vasquez, Andreas Koch. [[5th International Workshop on FPGAs for Software Programmers (FSP), 2018]](https://ieeexplore.ieee.org/document/8470463)
 
 # Predecessors of AutoDock-GPU
 
