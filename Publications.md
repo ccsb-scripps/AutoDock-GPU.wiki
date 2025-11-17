@@ -14,7 +14,7 @@
 
 - _**Benchmarking the Performance of Irregular Computations in AutoDock-GPU Molecular Docking**_. Leonardo Solis-Vasquez, Andreas F. Tillack, Diogo Santos-Martins, Andreas Koch, Scott LeGrand, Stefano Forli. [[Parallel Computing, 2021]](https://doi.org/10.1016/j.parco.2021.102861)
 
-- _**Parallelizing Irregular Computations for Molecular Docking**_. Leonardo Solis-Vasquez, Diogo Santos-Martins, Andreas F. Tillack, Andreas Koch, Jerome Eberhardt, Stefano Forli. [[10th Workshop on Irregular Applications: Architectures and Algorithms (IA^3), 2020]](https://ieeexplore.ieee.org/document/9407259)
+- _**Parallelizing Irregular Computations for Molecular Docking**_. Leonardo Solis-Vasquez, Diogo Santos-Martins, Andreas F. Tillack, Andreas Koch, Jerome Eberhardt, Stefano Forli. [[10th Workshop on Irregular Applications: Architectures and Algorithms (IA³), 2020]](https://ieeexplore.ieee.org/document/9407259)
 
 - _**Evaluating the Energy Efficiency of OpenCL-accelerated AutoDock Molecular Docking**_. Leonardo Solis-Vasquez, Diogo Santos-Martins, Andreas Koch, Stefano Forli. [[28th Euromicro International Conference on Parallel, Distributed and Network-Based Processing (PDP), 2020]](https://ieeexplore.ieee.org/document/9092332)
 
